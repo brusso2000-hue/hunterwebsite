@@ -242,6 +242,39 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
         stampSource();
         Snipcart.events.on('item.added', stampSource);
 
+        // GA4 funnel: add_to_cart → view_cart → begin_checkout → purchase. Reported from
+        // Snipcart's own events so every add button on the site is counted the same way
+        // (store cards, product pages, parts tables, guides, "bought together").
+        function gaItem(it) {
+          return { item_id: it.id, item_name: it.name, price: Number(it.price) || 0, quantity: Number(it.quantity) || 1 };
+        }
+        function cartPayload() {
+          var cart = Snipcart.store.getState().cart || {};
+          var list = (cart.items && (cart.items.items || cart.items)) || [];
+          if (!Array.isArray(list)) list = [];
+          return { currency: 'USD', value: Number(cart.subtotal != null ? cart.subtotal : cart.total) || 0, items: list.map(gaItem) };
+        }
+        function ga(name, params) {
+          try { if (GA4_ID && typeof window.gtag === 'function') window.gtag('event', name, Object.assign({ send_to: GA4_ID }, params)); } catch (e) {}
+        }
+        Snipcart.events.on('item.added', function (it) {
+          if (!it) return;
+          var item = gaItem(it);
+          ga('add_to_cart', { currency: 'USD', value: item.price * item.quantity, items: [item] });
+        });
+        Snipcart.events.on('theme.routechanged', function (r) {
+          try {
+            var to = String((r && r.to) || '');
+            var from = String((r && r.from) || '');
+            if (/^\/cart/.test(to) && !/^\/cart/.test(from)) ga('view_cart', cartPayload());
+            // Once per browser session: the checkout has several steps and a back button.
+            if (/^\/checkout/.test(to) && !sessionStorage.getItem('hp_checkout')) {
+              sessionStorage.setItem('hp_checkout', '1');
+              ga('begin_checkout', cartPayload());
+            }
+          } catch (e) { /* never break the cart */ }
+        });
+
         // Email the order's traffic source to the shop inbox (Snipcart's own order email
         // has no room for it). Sent through the same Formspree form as quote requests.
         function emailOrderSource(r) {
@@ -268,6 +301,7 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
 
         Snipcart.events.on('cart.confirmed', function (r) {
           r = r || {};
+          try { sessionStorage.removeItem('hp_checkout'); } catch (e) {}
           emailOrderSource(r);
           try {
             var b = r.billingAddress || {};

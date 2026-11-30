@@ -151,7 +151,6 @@ const isGold = /gold/i.test(product.slug);
           const v = b.closest('.fbt-item')?.querySelector<HTMLInputElement>('[data-fbt-volt] input:checked')?.value;
           await Snipcart.api.cart.items.add(toItem(b, v));
         }
-        w.gtag?.('event', 'add_to_cart', { items: picked.map((b) => ({ item_id: b.getAttribute('data-item-id') })) });
         Snipcart.api.theme.cart.open();
       } catch (e) {
         msg.textContent = 'Could not add everything to the cart. Please add the items one at a time or call us.';

@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ComingSoonCard from '../components/ComingSoonCard.astro';
 import { products, SYSTEMS, systemOf, typeOf, TYPE_LABEL, metalOf, productUrl, type ProductType } from '../lib/catalog';
-import { SITE } from '../lib/site';
+import { SITE, POLICY } from '../lib/site';
 
 const TYPES: ProductType[] = ['kit', 'pen', 'heavy-duty', 'prep', 'system', 'consumable', 'equipment', 'media', 'part'];
 const count = (fn: (p: (typeof products)[number]) => boolean) => products.filter(fn).length;
@@ -48,7 +48,7 @@ const schema = [
     <div class="wrap banner-in">
       <Breadcrumbs items={[['Home', '/'], ['Shop']]} />
       <h1 class="h-1">Product catalog</h1>
-      <p class="lede">Order direct from Hunter Products. Volume pricing, formal quotations and purchase orders available on request.</p>
+      <p class="lede">Order direct from Hunter Products. In stock: order by {POLICY.sameDayCutoff} on a business day and it ships today. Pay by card or PO. Free returns for {POLICY.returnDays} days.</p>
     </div>
   </div>
 
@@ -77,7 +77,7 @@ const schema = [
 
       <div class="f-help">
         <p class="h-4">Need a quote or PO?</p>
-        <p>Volume pricing and purchase orders for companies and institutions.</p>
+        <p>Add what you need to the cart, then request a quote. We'll send a formal quotation for exactly those items.</p>
         <a class="link" href="/contact/?topic=quote#quote">Request a quote <span class="arrow">→</span></a>
       </div>
     </aside>

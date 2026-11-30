@@ -102,9 +102,13 @@ const others = APPLICATIONS.filter((a) => !a.focus);
           or disassembly.
         </p>
         <div class="hero-ctas">
-          <a class="btn btn--primary" href="#systems">Explore systems <span class="arrow">→</span></a>
-          <a class="btn" href="/contact/?topic=technical#quote">Ask an application engineer</a>
+          <a class="btn btn--primary" href={productUrl(electronicsKit)}>Shop the {electronicsKit.name} · {fmtPrice(electronicsKit.price).replace('.00', '')} <span class="arrow">→</span></a>
+          <a class="btn" href="#systems">Explore systems</a>
         </div>
+        <p class="hero-sub">
+          In stock, ships today. Card or PO.{' '}
+          <a href="/contact/?topic=quote#quote">Get a quote</a> · <a href="/contact/?topic=technical#quote">Ask an application engineer</a>
+        </p>
       </div>
       <div class="hero-media">
         <Photo photo={photo('home-hero')} aspect="5 / 4" eager />
@@ -412,6 +416,8 @@ const others = APPLICATIONS.filter((a) => !a.focus);
   .hero .hero-ctas .btn--primary { background: #fff; border-color: #fff; color: var(--ink); }
   .hero .hero-ctas .btn--primary:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
   .hero .hero-ctas .btn:not(.btn--primary) { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+  .hero-sub { font-size: 15px; color: rgba(255, 255, 255, 0.82); margin-top: -6px; }
+  .hero-sub a { color: #fff; text-underline-offset: 3px; }
   .hero .hero-ctas .btn:not(.btn--primary):hover { background: #fff; color: var(--ink); border-color: #fff; }
   .hero-media :global(.ph-box) { border: 0; }
 
