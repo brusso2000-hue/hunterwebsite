@@ -8,6 +8,40 @@
     "description": "The most complete pen plating kit available. Covers the full range: Absorbent, Nickel, Gold 24K, Silver, Chrome Color, and Copper.",
     "dimensions": { "weight": 4808, "width": 30, "height": 20, "length": 25 },
     "slug": "deluxe-plating-kit",
+    "faq": [
+      {
+        "q": "What is in the Deluxe Kit?",
+        "a": "The variable DC power supply, connector cables and six pens: Absorbent (degreaser), Nickel, Gold 24K, Silver, Chrome Color and Copper."
+      },
+      {
+        "q": "How is it different from the Contact Repair Kit?",
+        "a": "Same power supply and cables. The Deluxe Kit has six pens for mixed-metal work. The Contact Repair Kit has only the three used for contact and connector repair: Absorbent, Nickel and Gold 24K."
+      },
+      {
+        "q": "Is it 110V or 220V?",
+        "a": "Either. Pick the input voltage when you order; the price is the same. The supply puts out 12V DC to the pens."
+      },
+      {
+        "q": "Does it need a tank, bath or rinse water?",
+        "a": "No. Each pen holds its own solution in the tip, so there is no tank to fill and no plating waste to handle. Wipe the part with a clean cloth between steps and at the end."
+      },
+      {
+        "q": "Can I buy replacement pens on their own?",
+        "a": "Yes. Every pen is sold individually and the power supply in the kit drives every pen in the Micro-Metallizer line, so you can add finishes or replace a pen whenever you need to."
+      },
+      {
+        "q": "How fast does it ship?",
+        "a": "Orders placed by 2 PM ET on a business day ship the same day from Flemington, NJ. We ship within the United States and worldwide; shipping cost is calculated at checkout."
+      },
+      {
+        "q": "Can my company pay by purchase order?",
+        "a": "Yes. Check out online with a credit card, or send a purchase order. If purchasing needs paperwork first, request a formal quotation and we reply within one business day."
+      },
+      {
+        "q": "What is the return policy?",
+        "a": "Return it within 14 days of delivery, new and unused in its original packaging. Hunter Products pays return shipping and there is no restocking fee."
+      }
+    ],
     "category": "kits",
     "sku": "PL-1000K",
     "voltage": ["110V", "220V"],
@@ -60,6 +94,40 @@
     "description": "Complete repair kit for electronic component restoration. Includes power supply, connector cables, Absorbent, Nickel, and 24K Gold pen.",
     "dimensions": { "weight": 4672, "width": 30, "height": 20, "length": 25 },
     "slug": "contact-repair-kit",
+    "faq": [
+      {
+        "q": "What is in the Contact Repair Kit?",
+        "a": "The variable DC power supply, connector cables and three pens: Absorbent (degreaser), Nickel and Gold 24K. That is the standard sequence for restoring worn or corroded contacts: clean, nickel underlayer, gold."
+      },
+      {
+        "q": "How is it different from the Deluxe Kit?",
+        "a": "Same power supply and cables. The Contact Repair Kit has the three pens used for contact and connector repair. The Deluxe Kit has six: it adds Silver, Chrome Color and Copper for general-purpose plating."
+      },
+      {
+        "q": "Is it 110V or 220V?",
+        "a": "Either. Pick the input voltage when you order; the price is the same. The supply puts out 12V DC to the pens."
+      },
+      {
+        "q": "Does it need a tank, bath or rinse water?",
+        "a": "No. Each pen holds its own solution in the tip, so there is no tank to fill and no plating waste to handle. Wipe the part with a clean cloth between steps and at the end."
+      },
+      {
+        "q": "Can I buy replacement pens on their own?",
+        "a": "Yes. Every pen is sold individually and the power supply in the kit drives every pen in the Micro-Metallizer line, so you can add finishes or replace a pen whenever you need to."
+      },
+      {
+        "q": "How fast does it ship?",
+        "a": "Orders placed by 2 PM ET on a business day ship the same day from Flemington, NJ. We ship within the United States and worldwide; shipping cost is calculated at checkout."
+      },
+      {
+        "q": "Can my company pay by purchase order?",
+        "a": "Yes. Check out online with a credit card, or send a purchase order. If purchasing needs paperwork first, request a formal quotation and we reply within one business day."
+      },
+      {
+        "q": "What is the return policy?",
+        "a": "Return it within 14 days of delivery, new and unused in its original packaging. Hunter Products pays return shipping and there is no restocking fee."
+      }
+    ],
     "category": "kits",
     "sku": "PL-1000C",
     "voltage": ["110V", "220V"],

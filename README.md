@@ -27,6 +27,12 @@ npm run build    # outputs to dist/
 - **Google Ads**: the tag and the purchase-conversion bridge are in `src/layouts/Base.astro`.
   Fill in `GOOGLE_ADS_LABELS` (purchase, lead, call) in `src/lib/site.ts`; each conversion fires only once its label is set.
 - **Quote form** posts to Formspree (`FORMSPREE_ENDPOINT` in `src/lib/site.ts`).
+  It also sits in short form on kit, system-product and system pages, pre-filled with the product. When the
+  visitor has items in the cart, the email carries `cart_items` and `cart_subtotal` so a formal quotation can
+  be written from it. Product pages link to it with `?topic=quote&product=…&qty=…`.
+- **GA4 funnel events** (`src/layouts/Base.astro`, product page): `view_item`, `add_to_cart`, `view_cart`,
+  `begin_checkout`, `purchase`, plus `generate_lead` from the quote form. Cart events come from Snipcart's own
+  events, so do not add `add_to_cart` calls to individual buttons (they would double count).
 - **Traffic source tracking** (`src/layouts/Base.astro`): on arrival the site saves where the visitor came
   from (referrer, UTM tags, ad click ID, landing page) in the browser for 180 days. Every quote form email
   and every Snipcart order (Metadata tab) carries `source`, `source_landing_page`, `first_visit` and, when

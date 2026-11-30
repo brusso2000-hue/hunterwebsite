@@ -252,19 +252,6 @@ const tableId = (t: GuideTable) => t.caption;
     </article>
   </div>
 
-  <script is:inline define:vars={{ guideSlug: g.slug }}>
-    // Report add-to-cart clicks made from a guide so guide-to-store traffic can be measured in GA4.
-    document.addEventListener('click', function (e) {
-      var btn = e.target && e.target.closest ? e.target.closest('.snipcart-add-item') : null;
-      if (!btn || typeof window.gtag !== 'function') return;
-      window.gtag('event', 'add_to_cart', {
-        currency: 'USD',
-        value: Number(btn.getAttribute('data-item-price')) || 0,
-        items: [{ item_id: btn.getAttribute('data-item-id'), item_name: btn.getAttribute('data-item-name') }],
-        guide: guideSlug,
-      });
-    });
-  </script>
 </Base>
 
 <style>
