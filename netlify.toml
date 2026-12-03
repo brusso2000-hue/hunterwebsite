@@ -115,6 +115,18 @@
   to = "/systems/carbitron-300/"
   status = 301
 
+# The tank comparison guide was folded into the main brush plating page (Dec 2026)
+# so one URL carries the "brush plating" ranking.
+[[redirects]]
+  from = "/guides/brush-plating-vs-tank-plating/"
+  to = "/brush-plating/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/brush-plating-vs-tank-plating"
+  to = "/brush-plating/"
+  status = 301
+
 # Old PDF library
 [[redirects]]
   from = "/docs/catalogs/Micro-Metallizer_Catalog.pdf"
