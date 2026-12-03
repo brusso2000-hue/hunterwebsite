@@ -21,7 +21,6 @@ Contact: hunter@hunterproducts.com, (908) 526-8440, 36 Madison Avenue, Flemingto
 - [Gold plating connector pins](https://hunterproducts.com/guides/gold-plating-connector-pins/)
 - [PCB gold finger repair](https://hunterproducts.com/guides/pcb-gold-finger-repair/)
 - [Restore PCB pad solderability](https://hunterproducts.com/guides/restore-pcb-pad-solderability/)
-- [Brush plating vs tank plating](https://hunterproducts.com/guides/brush-plating-vs-tank-plating/)
 - [Brush plating thickness and voltage chart](https://hunterproducts.com/guides/brush-plating-thickness-chart/)
 - [Brush plating substrate guide](https://hunterproducts.com/guides/brush-plating-substrate-guide/)
 - [Brush plating cost](https://hunterproducts.com/guides/brush-plating-cost/)

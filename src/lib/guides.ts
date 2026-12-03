@@ -191,14 +191,36 @@ export const GUIDES: Guide[] = [
       {
         heading: 'Brush plating vs tank plating',
         paragraphs: [
+          'Brush plating and tank plating deposit metal the same way. The difference is where the solution lives, and that decides which one fits your job.',
           'Brush plating wins when you need a finish on part of a part, need it in place, or need it today. Tank plating wins when you need the whole part covered, deposits thicker than a few microns, or thousands of parts a day. Many shops use both: a plating line for production and a brush plating kit for repair, rework and touch-up.',
         ],
+        table: {
+          caption: 'Brush plating vs tank plating',
+          head: ['', 'Tank plating', 'Brush plating'],
+          rows: [
+            ['Area plated', 'Entire immersed part', 'Only the work area'],
+            ['Disassembly', 'Part removed and masked', 'Plate in place'],
+            ['Where', 'Plating line', 'Bench or field'],
+            ['Solution', 'Open bath to maintain', 'Sealed pen cartridge'],
+            ['Waste', 'Bath disposal', 'No bath to dispose'],
+            ['Thickness', 'Built to spec on the line', '1.5 to 1.8 µm standard pens, 3 to 3.6 µm heavy-duty'],
+            ['Best for', 'Whole parts, production finishing, thick deposits', 'Spot repair, touch-up, contacts, prototypes'],
+          ],
+        },
       },
     ],
     faq: [
       {
         q: 'What is brush plating?',
         a: 'Brush plating is electroplating done with a solution-soaked tip instead of a tank. The part is connected to the negative lead of a DC supply, the tip to the positive lead, and metal deposits wherever the tip touches.',
+      },
+      {
+        q: 'What is the difference between brush plating and electroplating?',
+        a: 'Brush plating is a form of electroplating. Instead of immersing the part in a tank, the solution is held in an absorbent tip on the positive lead of a DC supply, and metal deposits only where the tip touches.',
+      },
+      {
+        q: 'Is brush plating as good as tank plating?',
+        a: 'For selective work like contact restoration, touch-up and re-tinning, yes. For thick deposits or plating whole parts in volume, tank plating is the better fit.',
       },
       {
         q: 'What else is brush plating called?',
@@ -226,7 +248,7 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'deluxe-plating-kit-heavy-duty', 'micro-metallizer-power-supply'],
-    related: ['brush-plating-vs-tank-plating', 'brush-plating-thickness-chart', 'plating-pen-voltage-chart', 'brush-plating-substrate-guide', 'brush-plating-cost', 'plating-pen-kit-comparison', 'gold-plating-pen-guide', 'silver-plating-pen-guide', 'nickel-plating-pen-guide', 'copper-plating-pen-guide', 'tin-plating-pen-guide', 'zinc-plating-pen-touch-up', 'palladium-plating-pen-guide', 'rhodium-plating-pen-guide', 'selective-plating'],
+    related: ['brush-plating-thickness-chart', 'plating-pen-voltage-chart', 'brush-plating-substrate-guide', 'brush-plating-cost', 'plating-pen-kit-comparison', 'gold-plating-pen-guide', 'silver-plating-pen-guide', 'nickel-plating-pen-guide', 'copper-plating-pen-guide', 'tin-plating-pen-guide', 'zinc-plating-pen-touch-up', 'palladium-plating-pen-guide', 'rhodium-plating-pen-guide', 'selective-plating'],
     updated: '2026-11-16',
   },
 
@@ -319,8 +341,8 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'tin-plating-pen', 'gold-24k-plating-pen'],
-    related: ['brush-plating', 'gold-plating-connector-pins', 'pcb-gold-finger-repair', 'restore-pcb-pad-solderability', 'tin-plating-pen-guide', 'nickel-plating-pen-guide', 'brush-plating-vs-tank-plating', 'brush-plating-substrate-guide'],
-    updated: '2026-11-16',
+    related: ['brush-plating', 'gold-plating-connector-pins', 'pcb-gold-finger-repair', 'restore-pcb-pad-solderability', 'tin-plating-pen-guide', 'nickel-plating-pen-guide', 'brush-plating-substrate-guide'],
+    updated: '2026-12-03',
   },
   {
     slug: 'gold-plating-connector-pins',
@@ -574,77 +596,7 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['tin-plating-pen', 'absorbent-degreaser-plating-pen', 'micro-metallizer-power-supply', 'contact-repair-kit'],
-    related: ['tin-plating-pen-guide', 'pcb-gold-finger-repair', 'brush-plating-substrate-guide', 'brush-plating-vs-tank-plating'],
-    updated: '2026-09-30',
-  },
-
-  {
-    slug: 'brush-plating-vs-tank-plating',
-    label: 'Brush plating vs tank plating',
-    h1: 'Brush plating vs tank plating: when each one wins',
-    metaTitle: 'Brush Plating vs Tank Plating: Cost, Thickness, When to Use',
-    metaDescription:
-      'Brush plating coats only where the pen touches: no tank, masking or bath waste. Compare area, thickness, turnaround and cost, and see when a tank line is still the better call.',
-    eyebrow: 'Selective plating basics',
-    lede: 'Brush plating and tank plating deposit metal the same way. The difference is where the solution lives, and that decides which one fits your job.',
-    answer:
-      'Brush plating holds the solution in a pen tip and plates only where it touches, so parts can be plated in place with no tank, masking or bath waste. Tank plating immerses the whole part, which suits thick buildup and high-volume whole-part finishing. For spot repair, touch-up and contact restoration, brush plating is faster and cheaper.',
-    sections: [
-      {
-        heading: 'Side by side',
-        table: {
-          caption: 'Brush plating vs tank plating',
-          head: ['', 'Tank plating', 'Brush plating'],
-          rows: [
-            ['Area plated', 'Entire immersed part', 'Only the work area'],
-            ['Disassembly', 'Part removed and masked', 'Plate in place'],
-            ['Where', 'Plating line', 'Bench or field'],
-            ['Solution', 'Open bath to maintain', 'Sealed pen cartridge'],
-            ['Waste', 'Bath disposal', 'No bath to dispose'],
-            ['Thickness', 'Built to spec on the line', '1.5 to 1.8 µm standard pens, 3 to 3.6 µm heavy-duty'],
-            ['Best for', 'Whole parts, production finishing, thick deposits', 'Spot repair, touch-up, contacts, prototypes'],
-          ],
-        },
-      },
-      {
-        heading: 'Where brush plating wins',
-        list: [
-          'Restoring worn connector pins, edge connectors and switch contacts in place',
-          'Re-tinning oxidized PCB pads and component leads',
-          'Touch-up and corrosion repair on installed fasteners and fittings',
-          'Prototype and development work where setting up a bath is not worth it',
-          'Field repairs where the part cannot travel to a plating shop',
-        ],
-      },
-      {
-        heading: 'Where tank plating wins',
-        paragraphs: [
-          'If you need to plate the entire part, need deposits thicker than a few microns, or are finishing thousands of parts a day, a plating line is the right tool. Brush plating pens top out at 1.5 to 1.8 µm with standard pens and 3 to 3.6 µm with heavy-duty pens.',
-        ],
-      },
-      {
-        heading: 'What brush plating costs to start',
-        paragraphs: [
-          'A complete Micro-Metallizer kit with power supply, cables and pens starts at $400 for the Contact Repair Kit. Individual pens run $65 to $310 depending on the metal. Each pen holds 10 ml of concentrated solution and covers roughly 300 square inches. There is no bath chemistry to buy, maintain or dispose of.',
-        ],
-      },
-    ],
-    faq: [
-      {
-        q: 'What is the difference between brush plating and electroplating?',
-        a: 'Brush plating is a form of electroplating. Instead of immersing the part in a tank, the solution is held in an absorbent tip on the positive lead of a DC supply, and metal deposits only where the tip touches.',
-      },
-      {
-        q: 'Is brush plating as good as tank plating?',
-        a: 'For selective work like contact restoration, touch-up and re-tinning, yes. For thick deposits or plating whole parts in volume, tank plating is the better fit.',
-      },
-      {
-        q: 'Is brush plating the same as selective plating?',
-        a: 'Yes. Brush plating, selective plating, spot plating and pen plating all describe plating only a chosen area without a tank.',
-      },
-    ],
-    products: ['deluxe-plating-kit', 'contact-repair-kit', 'deluxe-plating-kit-heavy-duty'],
-    related: ['brush-plating-cost', 'brush-plating-thickness-chart', 'brush-plating-substrate-guide'],
+    related: ['tin-plating-pen-guide', 'pcb-gold-finger-repair', 'brush-plating-substrate-guide', 'brush-plating'],
     updated: '2026-09-30',
   },
 
@@ -1175,7 +1127,7 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'gold-24k-plating-pen'],
-    related: ['brush-plating-vs-tank-plating', 'plating-pen-kit-comparison', 'plating-time-thickness-conversion', 'palladium-plating-pen-guide'],
+    related: ['brush-plating', 'plating-pen-kit-comparison', 'plating-time-thickness-conversion', 'palladium-plating-pen-guide'],
     updated: '2026-10-12',
   },
 
@@ -2300,7 +2252,7 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'gold-24k-heavy-duty-plating-pen', 'contact-repair-kit-heavy-duty'],
-    related: ['brush-plating-thickness-chart', 'plating-pen-voltage-chart', 'brush-plating-cost', 'brush-plating-vs-tank-plating'],
+    related: ['brush-plating-thickness-chart', 'plating-pen-voltage-chart', 'brush-plating-cost', 'brush-plating'],
     updated: '2026-11-20',
   },
 
