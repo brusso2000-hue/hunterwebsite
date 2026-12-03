@@ -109,6 +109,12 @@
   to = "/systems/micro-jet-200/"
   status = 301
 
+# Still crawled as a 404 in Search Console (Nov 2026)
+[[redirects]]
+  from = "/carbitron.html"
+  to = "/systems/carbitron-300/"
+  status = 301
+
 # Old PDF library
 [[redirects]]
   from = "/docs/catalogs/Micro-Metallizer_Catalog.pdf"
