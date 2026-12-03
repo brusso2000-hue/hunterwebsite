@@ -249,7 +249,7 @@ export const GUIDES: Guide[] = [
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'deluxe-plating-kit-heavy-duty', 'micro-metallizer-power-supply'],
     related: ['brush-plating-thickness-chart', 'plating-pen-voltage-chart', 'brush-plating-substrate-guide', 'brush-plating-cost', 'plating-pen-kit-comparison', 'gold-plating-pen-guide', 'silver-plating-pen-guide', 'nickel-plating-pen-guide', 'copper-plating-pen-guide', 'tin-plating-pen-guide', 'zinc-plating-pen-touch-up', 'palladium-plating-pen-guide', 'rhodium-plating-pen-guide', 'selective-plating'],
-    updated: '2026-11-16',
+    updated: '2026-12-03',
   },
 
   {
@@ -342,7 +342,7 @@ export const GUIDES: Guide[] = [
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'tin-plating-pen', 'gold-24k-plating-pen'],
     related: ['brush-plating', 'gold-plating-connector-pins', 'pcb-gold-finger-repair', 'restore-pcb-pad-solderability', 'tin-plating-pen-guide', 'nickel-plating-pen-guide', 'brush-plating-substrate-guide'],
-    updated: '2026-12-03',
+    updated: '2026-11-16',
   },
   {
     slug: 'gold-plating-connector-pins',
