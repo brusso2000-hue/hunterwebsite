@@ -48,9 +48,12 @@ const guides = GUIDES.filter((g) => g.products.includes(p.slug));
 
 const finish = FINISHES.find((f) => f.standard === p.id || f.heavy === p.id);
 
-const related = products
-  .filter((x) => x.id !== p.id && systemOf(x) === systemOf(p) && typeOf(x) === type)
-  .concat(products.filter((x) => x.id !== p.id && systemOf(x) === systemOf(p) && typeOf(x) !== type))
+// Page-only products never appear on other products' pages. On a page-only product,
+// its siblings (the other widths) come first, then the listed products.
+const relatedPool = products.filter((x) => x.id !== p.id && systemOf(x) === systemOf(p) && (p.unlisted || !x.unlisted));
+const related = (p.unlisted ? relatedPool.filter((x) => x.unlisted && typeOf(x) === type) : [])
+  .concat(relatedPool.filter((x) => !x.unlisted && typeOf(x) === type))
+  .concat(relatedPool.filter((x) => !x.unlisted && typeOf(x) !== type))
   .slice(0, 4);
 
 // Gold pens get the how-it-works animation (it shows a gold deposit).

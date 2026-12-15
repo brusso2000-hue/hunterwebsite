@@ -37,6 +37,12 @@ export interface Product {
    * Delete the field to put the product on sale.
    */
   comingSoon?: string;
+  /**
+   * Page only. The product keeps its own page (and its place in the sitemap) but is
+   * left out of the store grid, the system parts tables, the catalog tree and the
+   * "related products" on other product pages. Delete the field to list it.
+   */
+  unlisted?: boolean;
 }
 
 export interface ProductSection {
@@ -49,6 +55,9 @@ export interface ProductSection {
 }
 
 export const products = raw as Product[];
+
+/** Everything shown in the store and in system listings (see Product.unlisted). */
+export const listedProducts = products.filter((p) => !p.unlisted);
 
 /** False for products listed ahead of stock (see Product.comingSoon). */
 export function isBuyable(p: Product): boolean {
@@ -209,5 +218,5 @@ export function systemInfo(id: SystemId): SystemInfo {
 }
 
 export function productsForSystem(id: SystemId): Product[] {
-  return products.filter((p) => systemOf(p) === id);
+  return listedProducts.filter((p) => systemOf(p) === id);
 }
