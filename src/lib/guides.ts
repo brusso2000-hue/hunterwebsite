@@ -30,6 +30,8 @@ export interface GuideSection {
   steps?: GuideStep[];
   table?: GuideTable;
   note?: string;
+  /** [label, href] pairs shown as a link list at the end of the section. */
+  links?: [string, string][];
 }
 
 export interface Guide {
@@ -329,7 +331,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: 'Do I need masking for selective brush plating?',
-        a: 'Usually not. Metal deposits only where the pen tip touches.',
+        a: 'Usually not. Metal deposits only where the pen tip touches. On fine-pitch contacts or crowded boards, a strip of polyimide tape keeps solution off the neighbors.',
       },
       {
         q: 'What is selective gold plating used for?',
@@ -342,7 +344,7 @@ export const GUIDES: Guide[] = [
     ],
     products: ['contact-repair-kit', 'deluxe-plating-kit', 'tin-plating-pen', 'gold-24k-plating-pen'],
     related: ['brush-plating', 'gold-plating-connector-pins', 'pcb-gold-finger-repair', 'restore-pcb-pad-solderability', 'tin-plating-pen-guide', 'nickel-plating-pen-guide', 'brush-plating-substrate-guide'],
-    updated: '2026-11-16',
+    updated: '2026-12-15',
   },
   {
     slug: 'gold-plating-connector-pins',
@@ -394,6 +396,16 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Masking around the pins",
+        paragraphs: [
+          "Most pin work needs no masking, because the solution stays in the pen tip. If the pins are tightly spaced, or the connector body and neighboring contacts must stay clean, cover them with polyimide masking tape before you plate and peel it off after the final wipe.",
+        ],
+        links: [
+          ["How to mask for brush plating", "/guides/masking-for-brush-plating/"],
+          ["Polyimide Masking Tape, 1/4 in (RS-1101)", "/products/polyimide-masking-tape-quarter-inch/"],
+        ],
+      },
+      {
         heading: 'How much gold you can build',
         paragraphs: [
           'Standard pens reach a maximum of 1.5 to 1.8 µm. Heavy-duty pens carry more solution per cartridge and reach 3 to 3.6 µm, with the Gold Heavy pen depositing about 0.8 µm in 2 minutes. Each pen holds 10 ml of concentrated solution and covers roughly 300 square inches.',
@@ -440,8 +452,8 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'contact-repair-kit-heavy-duty', 'gold-24k-plating-pen', 'nickel-plating-pen'],
-    related: ['pcb-gold-finger-repair', 'nickel-plating-pen-guide', 'brush-plating-thickness-chart', 'brush-plating-substrate-guide'],
-    updated: '2026-09-30',
+    related: ['pcb-gold-finger-repair', 'nickel-plating-pen-guide', 'brush-plating-thickness-chart', 'brush-plating-substrate-guide', 'masking-for-brush-plating'],
+    updated: '2026-12-15',
   },
 
   {
@@ -496,6 +508,16 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Masking fine-pitch fingers",
+        paragraphs: [
+          "On most edge connectors you can plate one finger at a time with no masking. Where the fingers are fine-pitch, or you want to be certain nothing reaches the neighbors, run a strip of 1/4 in polyimide masking tape along each side of the finger before you plate. Press the edges down firmly, plate, and peel the tape off after the final wipe.",
+        ],
+        links: [
+          ["How to mask for brush plating", "/guides/masking-for-brush-plating/"],
+          ["Polyimide Masking Tape, 1/4 in (RS-1101)", "/products/polyimide-masking-tape-quarter-inch/"],
+        ],
+      },
+      {
         heading: 'Cleaning badly contaminated fingers',
         paragraphs: [
           'For fingers with heavy corrosion or residue, the Micro-Jet 200 micro-abrasive blaster handles PCB-level cleaning and surface prep with controlled particle delivery, so it cleans the contact without damaging fine traces or nearby component bodies.',
@@ -515,7 +537,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: 'Will plating one finger bridge to the next?',
-        a: 'Metal only deposits where the pen tip touches, so careful work plates one finger without plating its neighbors.',
+        a: 'Metal only deposits where the pen tip touches, so careful work plates one finger without plating its neighbors. On fine-pitch connectors, mask the neighboring fingers with polyimide tape first.',
       },
       {
         q: 'Do I need nickel under the gold on PCB fingers?',
@@ -527,8 +549,133 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'gold-24k-plating-pen', 'nickel-plating-pen', 'micro-jet-200-system'],
-    related: ['gold-plating-connector-pins', 'restore-pcb-pad-solderability', 'nickel-plating-pen-guide', 'plating-time-thickness-conversion'],
-    updated: '2026-09-30',
+    related: ['gold-plating-connector-pins', 'restore-pcb-pad-solderability', 'nickel-plating-pen-guide', 'plating-time-thickness-conversion', 'masking-for-brush-plating'],
+    updated: '2026-12-15',
+  },
+
+  {
+    slug: 'masking-for-brush-plating',
+    label: 'Masking for brush plating',
+    h1: 'How to mask for brush plating: when you need tape and how to apply it',
+    metaTitle: 'Masking for Brush Plating: When and How to Use Tape',
+    metaDescription:
+      "Most pen plating needs no masking. Learn when to mask gold fingers, pads and connector pins, which tape to use and how to apply it so solution cannot creep.",
+    eyebrow: 'Electronics & PCB',
+    lede: "A plating pen deposits metal only where the tip touches, so most jobs need no masking. On fine-pitch contacts and crowded boards, a strip of polyimide tape makes the work cleaner and faster.",
+    answer:
+      "You usually do not need to mask for brush plating, because the solution stays in the pen tip. Mask when contacts sit close together, when you want a straight edge on the deposit, or when something beside the repair must stay clean. Use polyimide tape with a silicone adhesive, press the edges down firmly, plate, wipe with a clean cloth and peel the tape back slowly.",
+    sections: [
+      {
+        heading: 'When you can skip masking',
+        paragraphs: [
+          "Tank plating coats everything that goes in the bath, so everything you do not want plated has to be masked first. Brush plating works the other way around. The solution is held in the pen tip and metal deposits only where the tip touches the part.",
+          "For a worn connector pin, a single pad or a contact with room around it, careful pen work is all the control you need. Masking those jobs adds time without improving the result.",
+        ],
+      },
+      {
+        heading: 'When masking is worth the time',
+        list: [
+          "Fine-pitch edge connector fingers, where there is little room between one finger and the next",
+          "A deposit that needs a clean, straight edge, such as plating up to the boundary between two finishes",
+          "Components, labels or connector bodies beside the repair that must stay free of solution",
+          "Crowded, populated boards where a slip of the pen would touch a neighboring pad",
+          "Repeat work, where taping a row of boards the same way keeps every repair consistent",
+        ],
+      },
+      {
+        heading: 'Which tape to use',
+        paragraphs: [
+          "Polyimide film with a silicone adhesive is the standard masking tape in electronics work. It is the same amber tape used to protect boards during soldering and rework, and it is thin enough to lie flat between closely spaced contacts.",
+          "Pick the width by the job. A narrow strip goes between fingers and pads. A wide strip covers a row of components in one piece.",
+        ],
+        table: {
+          caption: 'Hunter polyimide masking tape widths',
+          head: ['Part no.', 'Width', 'Roll length', 'Best for'],
+          rows: [
+            ['RS-1101', '1/4 in (6 mm)', '36 yd (33 m)', 'Edge connector fingers and the narrow gaps between pads'],
+            ['RS-1102', '1/2 in (12 mm)', '36 yd (33 m)', 'General masking around a connector or a group of pads'],
+            ['RS-1103', '1 in (25 mm)', '36 yd (33 m)', 'Covering large areas of a board or part in one strip'],
+          ],
+        },
+        note: 'Hunter polyimide masking tape is a new item. First stock is due in early 2027, and each product page has a Notify me button.',
+        links: [
+          ['Polyimide Masking Tape, 1/4 in (RS-1101)', '/products/polyimide-masking-tape-quarter-inch/'],
+          ['Polyimide Masking Tape, 1/2 in (RS-1102)', '/products/polyimide-masking-tape-half-inch/'],
+          ['Polyimide Masking Tape, 1 in (RS-1103)', '/products/polyimide-masking-tape-one-inch/'],
+        ],
+      },
+      {
+        heading: 'Step by step',
+        steps: [
+          {
+            title: 'Start clean and dry',
+            text: "Tape only seals on a clean, dry surface. Wipe away dust, oils and flux residue with a clean, lint-free cloth before you tape.",
+          },
+          {
+            title: 'Lay the tape',
+            text: "Place the tape so only the area you want to plate is left exposed. On an edge connector, run a strip along each side of the finger you are repairing. Keep the tape off the contact itself.",
+          },
+          {
+            title: 'Seal the edges',
+            text: "Press the tape edges down firmly with a fingernail or a plastic tool. A sealed edge is what stops solution from creeping underneath.",
+          },
+          {
+            title: 'Plate as usual',
+            text: "Run your normal pen sequence on the exposed area: degrease at 10 to 12V, nickel at 5 to 6V if copper is showing, then the finish metal. Wipe with a clean cloth between steps.",
+          },
+          {
+            title: 'Wipe, then peel',
+            text: "Wipe the area once more with a clean cloth, then peel the tape back slowly at a low angle. Check the edge of the deposit and the surfaces that were covered.",
+          },
+        ],
+      },
+      {
+        heading: 'Common masking mistakes',
+        list: [
+          "Taping over a dirty or damp surface, so the edge never seals",
+          "Leaving the tape edge unpressed, which lets solution creep under it",
+          "Covering part of the contact you meant to plate",
+          "Peeling the tape off fast and straight up, instead of slowly at a low angle",
+          "Masking jobs that do not need it, when careful pen work would be quicker",
+        ],
+      },
+      {
+        heading: 'Masking gold fingers on an edge connector',
+        paragraphs: [
+          "Gold finger repair is the most common reason to mask. Run a strip of 1/4 in tape along each side of the worn finger, press the edges down, and plate the exposed finger: nickel first if copper is showing, then 24K gold. Move the tape and repeat for the next one.",
+          "The full repair sequence, with voltages and plating times, is in the gold finger repair guide.",
+        ],
+        links: [
+          ['PCB gold finger repair: re-plating worn edge connectors', '/guides/pcb-gold-finger-repair/'],
+          ['How to gold plate connector pins without a tank', '/guides/gold-plating-connector-pins/'],
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you need to mask for brush plating?',
+        a: "Usually not. Metal deposits only where the pen tip touches. Masking helps on fine-pitch contacts, when you want a straight edge on the deposit, or when something beside the repair must stay clean.",
+      },
+      {
+        q: 'What tape is used for masking during plating?',
+        a: "For electronics work, polyimide tape with a silicone adhesive is the usual choice. It is thin, lies flat between contacts and is the same tape used to mask boards during soldering.",
+      },
+      {
+        q: 'Can I use Kapton tape to mask for plating?',
+        a: "Kapton is DuPont's brand name for polyimide film. Tape made with it, or any polyimide tape with a silicone adhesive, is used the same way for masking.",
+      },
+      {
+        q: 'How do I stop plating solution getting under the tape?',
+        a: "Tape a clean, dry surface and press the tape edges down firmly before you plate. Solution creeps under edges that are not sealed.",
+      },
+      {
+        q: 'What width of masking tape do I need?',
+        a: "Use 1/4 in for edge connector fingers and gaps between pads, 1/2 in for general masking around a connector, and 1 in to cover large areas in one strip.",
+      },
+    ],
+    products: ['contact-repair-kit', 'gold-24k-plating-pen', 'nickel-plating-pen', 'absorbent-degreaser-plating-pen'],
+    related: ['pcb-gold-finger-repair', 'gold-plating-connector-pins', 'restore-pcb-pad-solderability', 'gold-plating-pen-guide'],
+    updated: '2026-12-15',
   },
 
   {
@@ -565,6 +712,16 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: "Protecting nearby components",
+        paragraphs: [
+          "On a populated board, cover the components and pads next to the one you are re-tinning with polyimide masking tape. It keeps solution off parts that do not need it and gives you a clean edge to work up to.",
+        ],
+        links: [
+          ["How to mask for brush plating", "/guides/masking-for-brush-plating/"],
+          ["Polyimide Masking Tape, 1/2 in (RS-1102)", "/products/polyimide-masking-tape-half-inch/"],
+        ],
+      },
+      {
         heading: 'Substrate check',
         paragraphs: [
           'Tin plates over any metallic surface except aluminum and chromium. Copper pads, brass terminals and steel leads all take tin directly.',
@@ -596,8 +753,8 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['tin-plating-pen', 'absorbent-degreaser-plating-pen', 'micro-metallizer-power-supply', 'contact-repair-kit'],
-    related: ['tin-plating-pen-guide', 'pcb-gold-finger-repair', 'brush-plating-substrate-guide', 'brush-plating'],
-    updated: '2026-09-30',
+    related: ['tin-plating-pen-guide', 'pcb-gold-finger-repair', 'brush-plating-substrate-guide', 'brush-plating', 'masking-for-brush-plating'],
+    updated: '2026-12-15',
   },
 
   {
