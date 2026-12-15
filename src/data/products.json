@@ -1881,6 +1881,10 @@
           [
             "Contact Repair Kit (PL-1000C)",
             "/products/contact-repair-kit/"
+          ],
+          [
+            "Polyimide Masking Dots, 1/4 in (RS-1105)",
+            "/products/polyimide-masking-dots-quarter-inch/"
           ]
         ]
       },
@@ -2042,6 +2046,10 @@
           [
             "Contact Repair Kit (PL-1000C)",
             "/products/contact-repair-kit/"
+          ],
+          [
+            "Polyimide Masking Dots, 1/4 in (RS-1105)",
+            "/products/polyimide-masking-dots-quarter-inch/"
           ]
         ]
       },
@@ -2203,6 +2211,10 @@
           [
             "Contact Repair Kit (PL-1000C)",
             "/products/contact-repair-kit/"
+          ],
+          [
+            "Polyimide Masking Dots, 1/4 in (RS-1105)",
+            "/products/polyimide-masking-dots-quarter-inch/"
           ]
         ]
       },
@@ -2273,6 +2285,175 @@
       "Aerospace & Defense"
     ],
     "comingSoon": "Arriving early 2027",
+    "unlisted": true
+  },
+  {
+    "id": "RS-1105",
+    "name": "Polyimide Masking Dots, 1/4 in, Roll of 1,000",
+    "price": 24,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Pre-cut 1/4 in (6 mm) polyimide masking dots for covering single pads, test points, vias and plated holes while you brush plate. Roll of 1,000, silicone adhesive.",
+    "dimensions": {
+      "weight": 40,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-dots-quarter-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1105",
+    "h1": "Polyimide Masking Dots for PCB Pads and Test Points, 1/4 in, Roll of 1,000",
+    "metaTitle": "Polyimide Masking Dots 1/4 in, Roll of 1,000 | PCB Masking",
+    "metaDescription": "1/4 in polyimide masking dots (discs), roll of 1,000. Pre-cut circles that mask single pads, test points, vias and holes in plating and PCB rework. {price}.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1105"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Diameter",
+        "1/4 in (about 6 mm)"
+      ],
+      [
+        "Quantity",
+        "1,000 dots per roll"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Polyimide masking dots are pre-cut circles of polyimide film with a silicone adhesive on one side. Each dot covers one small round feature, such as a single pad, a test point, a via, a plated hole or an individual contact, so plating solution stays off it while you work on the contact beside it with a Micro-Metallizer pen.\n\nA dot does this job faster and more neatly than tape. There is nothing to cut, every circle is the same size, and a round mask has no corners to lift. These dots are 1/4 in (about 6 mm) across and come 1,000 to a roll. You will also see them sold as polyimide masking discs or polyimide tape dots. For long runs such as a row of edge connector fingers, use polyimide masking tape instead.\n\nThis is a new item for Hunter Products and it is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "sections": [
+      {
+        "heading": "When to mask with dots instead of tape",
+        "paragraphs": [
+          "Most Micro-Metallizer jobs need no masking at all, because metal deposits only where the pen tip touches. Masking dots are for the jobs where the work is tight or crowded and one small feature has to stay clean.",
+          "Use a dot when the thing you are protecting is small and round or stands alone: a test point next to the pad you are plating, a via or plated hole that solution should not get into, a single pad in a crowded area of the board, or one contact in a group that already has a good finish.",
+          "Use tape when the thing you are protecting is long or straight, such as the fingers on either side of the one you are repairing. Many PCB repairs use both: tape along the run and a dot over each feature the tape cannot reach.",
+          "Polyimide dots and discs are a common masking material in electronics work, used to cover pads, holes and test points during soldering, coating and board rework."
+        ]
+      },
+      {
+        "heading": "How to mask a pad or test point with a dot",
+        "paragraphs": [
+          "1. Start with a clean, dry surface so the dot sticks. Wipe away dust and oils with a clean cloth.",
+          "2. Lift one dot from the roll with tweezers or a fingertip and center it over the pad, test point, via or hole you want to protect. The dot should overlap the feature all the way around.",
+          "3. Press the dot down from the center out to the edge with a fingernail or a plastic tool. A sealed edge is what stops solution from creeping underneath.",
+          "4. Run your normal pen sequence on the exposed contact: degrease, nickel if copper is showing, then the finish metal. Wipe with a clean cloth between steps.",
+          "5. Wipe the area once more, then lift the edge of the dot with tweezers and peel it off slowly."
+        ],
+        "links": [
+          [
+            "How to mask for brush plating: when you need tape and how to apply it",
+            "/guides/masking-for-brush-plating/"
+          ],
+          [
+            "How to restore solderability on oxidized PCB pads",
+            "/guides/restore-pcb-pad-solderability/"
+          ],
+          [
+            "Contact Repair Kit (PL-1000C)",
+            "/products/contact-repair-kit/"
+          ]
+        ]
+      },
+      {
+        "heading": "Masking dots or masking tape",
+        "table": {
+          "head": [
+            "Part no.",
+            "Format",
+            "Size",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "RS-1105",
+              "Pre-cut dots",
+              "1/4 in (about 6 mm) diameter, 1,000 per roll",
+              "Single pads, test points, vias, plated holes and individual contacts"
+            ],
+            [
+              "RS-1101",
+              "Tape",
+              "1/4 in (6 mm) x 36 yd",
+              "Edge connector fingers and the narrow gaps between pads"
+            ],
+            [
+              "RS-1102",
+              "Tape",
+              "1/2 in (12 mm) x 36 yd",
+              "General masking around a connector or a group of pads"
+            ],
+            [
+              "RS-1103",
+              "Tape",
+              "1 in (25 mm) x 36 yd",
+              "Covering large areas of a board or part in one strip"
+            ]
+          ],
+          "links": {
+            "RS-1101": "/products/polyimide-masking-tape-quarter-inch/",
+            "RS-1102": "/products/polyimide-masking-tape-half-inch/",
+            "RS-1103": "/products/polyimide-masking-tape-one-inch/"
+          }
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are polyimide masking dots used for?",
+        "a": "They cover small round features that should not be plated, soldered or coated. In brush plating a dot keeps solution off a single pad, test point, via, plated hole or contact while you plate the one next to it."
+      },
+      {
+        "q": "Do I need masking dots to use a plating pen?",
+        "a": "Usually not. Metal deposits only where the pen tip touches. Dots help on tight or crowded work, when a test point, via or neighboring pad sits close to the contact you are plating and must stay clean."
+      },
+      {
+        "q": "Are masking dots and masking discs the same thing?",
+        "a": "Yes. Polyimide masking dots, polyimide masking discs, polyimide tape dots and high temperature masking dots are names different suppliers use for the same kind of product: a pre-cut circle of polyimide film with adhesive on one side."
+      },
+      {
+        "q": "Are these Kapton dots?",
+        "a": "Kapton is DuPont's brand name for polyimide film. These are generic polyimide dots with a silicone adhesive, the same type of product, and they are not sold as Kapton."
+      },
+      {
+        "q": "When should I use dots instead of masking tape?",
+        "a": "Use a dot for one small round feature, such as a pad, test point, via or hole. Use tape for long, straight masking such as the edge connector fingers beside the one you are repairing. The same polyimide tape comes in 1/4 in (RS-1101), 1/2 in (RS-1102) and 1 in (RS-1103) widths."
+      },
+      {
+        "q": "What size are the dots and how many are on a roll?",
+        "a": "Each dot is 1/4 in (about 6 mm) in diameter and there are 1,000 dots on a roll."
+      },
+      {
+        "q": "When will the masking dots be in stock?",
+        "a": "This is a new item and it is not on sale yet. Choose Notify me on this page and we will email you when it is in stock."
+      }
+    ],
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Coming soon",
     "unlisted": true
   }
 ]
