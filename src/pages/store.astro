@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ComingSoonCard from '../components/ComingSoonCard.astro';
-import { products, SYSTEMS, systemOf, typeOf, TYPE_LABEL, metalOf, productUrl, type ProductType } from '../lib/catalog';
+// Page-only products (Product.unlisted) are not shown in the store.
+import { listedProducts as products, SYSTEMS, systemOf, typeOf, TYPE_LABEL, metalOf, productUrl, type ProductType } from '../lib/catalog';
 import { SITE, POLICY } from '../lib/site';
 
 const TYPES: ProductType[] = ['kit', 'pen', 'heavy-duty', 'prep', 'system', 'consumable', 'equipment', 'media', 'part'];

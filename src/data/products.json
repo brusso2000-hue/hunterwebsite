@@ -1791,5 +1791,488 @@
     "longDescription": "Replacement safety viewing glass for the Model 1210BCG blast cabinet.\n\nFits the Model 1210BCG blast cabinet (AB2005) used with the Micro-Jet 200.",
     "applications": ["Electronics & PCB", "Manufacturing"],
     "kind": "part"
+  },
+  {
+    "id": "RS-1101",
+    "name": "Polyimide Masking Tape, 1/4 in",
+    "price": 7.5,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking gold fingers, pads and traces while you brush plate. 1/4 in (6 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 40,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-quarter-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1101",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1/4 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1/4 in x 36 yd | Plating & PCB Rework",
+    "metaDescription": "1/4 in (6 mm) polyimide masking tape, 36 yd roll, silicone adhesive. Masks gold fingers, pads and traces during brush plating and PCB rework. {price}.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1101"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1/4 in (6 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/4 in width is the one to reach for on edge connector fingers and the narrow gaps between pads, where a wider strip would cover the contact you are trying to plate.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "sections": [
+      {
+        "heading": "When to mask for brush plating",
+        "paragraphs": [
+          "Most Micro-Metallizer jobs need no masking at all, because metal deposits only where the pen tip touches. Tape is for the jobs where the work is tight or the surroundings matter.",
+          "Mask when the contact you are plating sits close to its neighbors, as on fine-pitch edge connector fingers. Mask when you want a clean, straight edge on the new deposit. Mask when something next to the repair must stay free of solution, such as a component body, a label or an adjacent finish.",
+          "Polyimide film with a silicone adhesive is the standard masking tape in electronics work, used for the same job during soldering and board rework."
+        ]
+      },
+      {
+        "heading": "How to mask a contact before plating",
+        "paragraphs": [
+          "1. Start with a clean, dry surface so the tape sticks. Wipe away dust and oils with a clean cloth.",
+          "2. Lay the tape so only the area you want to plate is left exposed. On edge connectors, run a strip along each side of the finger you are repairing.",
+          "3. Press the tape edges down firmly with a fingernail or a plastic tool. A sealed edge is what stops solution from creeping underneath.",
+          "4. Run your normal pen sequence on the exposed area: degrease, nickel if copper is showing, then the finish metal. Wipe with a clean cloth between steps.",
+          "5. Wipe the area once more, then peel the tape back slowly at a low angle."
+        ],
+        "links": [
+          [
+            "PCB gold finger repair: step-by-step guide",
+            "/guides/pcb-gold-finger-repair/"
+          ],
+          [
+            "How to gold plate connector pins without a tank",
+            "/guides/gold-plating-connector-pins/"
+          ],
+          [
+            "Contact Repair Kit (PL-1000C)",
+            "/products/contact-repair-kit/"
+          ]
+        ]
+      },
+      {
+        "heading": "Choose a width",
+        "table": {
+          "head": [
+            "Part no.",
+            "Width",
+            "Roll length",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "RS-1101",
+              "1/4 in (6 mm)",
+              "36 yd (33 m)",
+              "Edge connector fingers and the narrow gaps between pads"
+            ],
+            [
+              "RS-1102",
+              "1/2 in (12 mm)",
+              "36 yd (33 m)",
+              "General masking around a connector or a group of pads"
+            ],
+            [
+              "RS-1103",
+              "1 in (25 mm)",
+              "36 yd (33 m)",
+              "Covering large areas of a board or part in one strip"
+            ]
+          ],
+          "links": {
+            "RS-1102": "/products/polyimide-masking-tape-half-inch/",
+            "RS-1103": "/products/polyimide-masking-tape-one-inch/"
+          }
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is polyimide masking tape used for?",
+        "a": "It covers the areas of a board or part that should not be plated, soldered or coated. In brush plating it keeps solution off adjacent gold fingers, pads, traces and components while you plate the contact next to them."
+      },
+      {
+        "q": "Do I need masking tape to use a plating pen?",
+        "a": "Usually not. Metal deposits only where the pen tip touches. Tape helps on tight work, such as fine-pitch edge connector fingers, when you want a straight edge on the deposit, or when something beside the repair must stay clean."
+      },
+      {
+        "q": "Is this Kapton tape?",
+        "a": "Kapton is DuPont's brand name for polyimide film. This is a generic polyimide tape with a silicone adhesive, the same type of tape, and it is not sold as Kapton."
+      },
+      {
+        "q": "What temperature is the tape rated for?",
+        "a": "The manufacturer rates it to 260°C (500°F). Brush plating is done at room temperature, so heat is not a factor in plating work."
+      },
+      {
+        "q": "What size is the roll?",
+        "a": "1/4 in (6 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/2 in (RS-1102) and 1 in (RS-1103)."
+      },
+      {
+        "q": "When will it be in stock?",
+        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
+      }
+    ],
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027",
+    "unlisted": true
+  },
+  {
+    "id": "RS-1102",
+    "name": "Polyimide Masking Tape, 1/2 in",
+    "price": 12.5,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking gold fingers, pads and traces while you brush plate. 1/2 in (12 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 60,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-half-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1102",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1/2 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1/2 in x 36 yd | Plating & PCB Rework",
+    "metaDescription": "1/2 in (12 mm) polyimide masking tape, 36 yd roll, silicone adhesive. Masks gold fingers, pads and traces during brush plating and PCB rework. {price}.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1102"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1/2 in (12 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/2 in width is the general-purpose size: wide enough to protect the area around a connector or a group of pads in one strip, narrow enough to place accurately.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "sections": [
+      {
+        "heading": "When to mask for brush plating",
+        "paragraphs": [
+          "Most Micro-Metallizer jobs need no masking at all, because metal deposits only where the pen tip touches. Tape is for the jobs where the work is tight or the surroundings matter.",
+          "Mask when the contact you are plating sits close to its neighbors, as on fine-pitch edge connector fingers. Mask when you want a clean, straight edge on the new deposit. Mask when something next to the repair must stay free of solution, such as a component body, a label or an adjacent finish.",
+          "Polyimide film with a silicone adhesive is the standard masking tape in electronics work, used for the same job during soldering and board rework."
+        ]
+      },
+      {
+        "heading": "How to mask a contact before plating",
+        "paragraphs": [
+          "1. Start with a clean, dry surface so the tape sticks. Wipe away dust and oils with a clean cloth.",
+          "2. Lay the tape so only the area you want to plate is left exposed. On edge connectors, run a strip along each side of the finger you are repairing.",
+          "3. Press the tape edges down firmly with a fingernail or a plastic tool. A sealed edge is what stops solution from creeping underneath.",
+          "4. Run your normal pen sequence on the exposed area: degrease, nickel if copper is showing, then the finish metal. Wipe with a clean cloth between steps.",
+          "5. Wipe the area once more, then peel the tape back slowly at a low angle."
+        ],
+        "links": [
+          [
+            "PCB gold finger repair: step-by-step guide",
+            "/guides/pcb-gold-finger-repair/"
+          ],
+          [
+            "How to gold plate connector pins without a tank",
+            "/guides/gold-plating-connector-pins/"
+          ],
+          [
+            "Contact Repair Kit (PL-1000C)",
+            "/products/contact-repair-kit/"
+          ]
+        ]
+      },
+      {
+        "heading": "Choose a width",
+        "table": {
+          "head": [
+            "Part no.",
+            "Width",
+            "Roll length",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "RS-1101",
+              "1/4 in (6 mm)",
+              "36 yd (33 m)",
+              "Edge connector fingers and the narrow gaps between pads"
+            ],
+            [
+              "RS-1102",
+              "1/2 in (12 mm)",
+              "36 yd (33 m)",
+              "General masking around a connector or a group of pads"
+            ],
+            [
+              "RS-1103",
+              "1 in (25 mm)",
+              "36 yd (33 m)",
+              "Covering large areas of a board or part in one strip"
+            ]
+          ],
+          "links": {
+            "RS-1101": "/products/polyimide-masking-tape-quarter-inch/",
+            "RS-1103": "/products/polyimide-masking-tape-one-inch/"
+          }
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is polyimide masking tape used for?",
+        "a": "It covers the areas of a board or part that should not be plated, soldered or coated. In brush plating it keeps solution off adjacent gold fingers, pads, traces and components while you plate the contact next to them."
+      },
+      {
+        "q": "Do I need masking tape to use a plating pen?",
+        "a": "Usually not. Metal deposits only where the pen tip touches. Tape helps on tight work, such as fine-pitch edge connector fingers, when you want a straight edge on the deposit, or when something beside the repair must stay clean."
+      },
+      {
+        "q": "Is this Kapton tape?",
+        "a": "Kapton is DuPont's brand name for polyimide film. This is a generic polyimide tape with a silicone adhesive, the same type of tape, and it is not sold as Kapton."
+      },
+      {
+        "q": "What temperature is the tape rated for?",
+        "a": "The manufacturer rates it to 260°C (500°F). Brush plating is done at room temperature, so heat is not a factor in plating work."
+      },
+      {
+        "q": "What size is the roll?",
+        "a": "1/2 in (12 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/4 in (RS-1101) and 1 in (RS-1103)."
+      },
+      {
+        "q": "When will it be in stock?",
+        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
+      }
+    ],
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027",
+    "unlisted": true
+  },
+  {
+    "id": "RS-1103",
+    "name": "Polyimide Masking Tape, 1 in",
+    "price": 22,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking gold fingers, pads and traces while you brush plate. 1 in (25 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 100,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-one-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1103",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1 in x 36 yd | Plating & PCB Rework",
+    "metaDescription": "1 in (25 mm) polyimide masking tape, 36 yd roll, silicone adhesive. Masks gold fingers, pads and traces during brush plating and PCB rework. {price}.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1103"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1 in (25 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1 in width covers large areas of a board or part in one strip, such as a row of components beside the contacts you are plating.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "sections": [
+      {
+        "heading": "When to mask for brush plating",
+        "paragraphs": [
+          "Most Micro-Metallizer jobs need no masking at all, because metal deposits only where the pen tip touches. Tape is for the jobs where the work is tight or the surroundings matter.",
+          "Mask when the contact you are plating sits close to its neighbors, as on fine-pitch edge connector fingers. Mask when you want a clean, straight edge on the new deposit. Mask when something next to the repair must stay free of solution, such as a component body, a label or an adjacent finish.",
+          "Polyimide film with a silicone adhesive is the standard masking tape in electronics work, used for the same job during soldering and board rework."
+        ]
+      },
+      {
+        "heading": "How to mask a contact before plating",
+        "paragraphs": [
+          "1. Start with a clean, dry surface so the tape sticks. Wipe away dust and oils with a clean cloth.",
+          "2. Lay the tape so only the area you want to plate is left exposed. On edge connectors, run a strip along each side of the finger you are repairing.",
+          "3. Press the tape edges down firmly with a fingernail or a plastic tool. A sealed edge is what stops solution from creeping underneath.",
+          "4. Run your normal pen sequence on the exposed area: degrease, nickel if copper is showing, then the finish metal. Wipe with a clean cloth between steps.",
+          "5. Wipe the area once more, then peel the tape back slowly at a low angle."
+        ],
+        "links": [
+          [
+            "PCB gold finger repair: step-by-step guide",
+            "/guides/pcb-gold-finger-repair/"
+          ],
+          [
+            "How to gold plate connector pins without a tank",
+            "/guides/gold-plating-connector-pins/"
+          ],
+          [
+            "Contact Repair Kit (PL-1000C)",
+            "/products/contact-repair-kit/"
+          ]
+        ]
+      },
+      {
+        "heading": "Choose a width",
+        "table": {
+          "head": [
+            "Part no.",
+            "Width",
+            "Roll length",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "RS-1101",
+              "1/4 in (6 mm)",
+              "36 yd (33 m)",
+              "Edge connector fingers and the narrow gaps between pads"
+            ],
+            [
+              "RS-1102",
+              "1/2 in (12 mm)",
+              "36 yd (33 m)",
+              "General masking around a connector or a group of pads"
+            ],
+            [
+              "RS-1103",
+              "1 in (25 mm)",
+              "36 yd (33 m)",
+              "Covering large areas of a board or part in one strip"
+            ]
+          ],
+          "links": {
+            "RS-1101": "/products/polyimide-masking-tape-quarter-inch/",
+            "RS-1102": "/products/polyimide-masking-tape-half-inch/"
+          }
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is polyimide masking tape used for?",
+        "a": "It covers the areas of a board or part that should not be plated, soldered or coated. In brush plating it keeps solution off adjacent gold fingers, pads, traces and components while you plate the contact next to them."
+      },
+      {
+        "q": "Do I need masking tape to use a plating pen?",
+        "a": "Usually not. Metal deposits only where the pen tip touches. Tape helps on tight work, such as fine-pitch edge connector fingers, when you want a straight edge on the deposit, or when something beside the repair must stay clean."
+      },
+      {
+        "q": "Is this Kapton tape?",
+        "a": "Kapton is DuPont's brand name for polyimide film. This is a generic polyimide tape with a silicone adhesive, the same type of tape, and it is not sold as Kapton."
+      },
+      {
+        "q": "What temperature is the tape rated for?",
+        "a": "The manufacturer rates it to 260°C (500°F). Brush plating is done at room temperature, so heat is not a factor in plating work."
+      },
+      {
+        "q": "What size is the roll?",
+        "a": "1 in (25 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/4 in (RS-1101) and 1/2 in (RS-1102)."
+      },
+      {
+        "q": "When will it be in stock?",
+        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
+      }
+    ],
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027",
+    "unlisted": true
   }
 ]
