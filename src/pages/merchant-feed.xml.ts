@@ -6,7 +6,7 @@
 // Products without a photo are left out: Google rejects listings with no
 // image. Drop a photo into public/img/products/<slug>.jpg (or add an
 // `image` to products.json) and the product joins the feed on next deploy.
-import { products, systemOf, systemInfo, typeOf, TYPE_LABEL, productUrl } from '../lib/catalog';
+import { products, systemOf, systemInfo, typeOf, TYPE_LABEL, productUrl, isBuyable } from '../lib/catalog';
 import { productPhoto } from '../lib/photos';
 import { SITE } from '../lib/site';
 
@@ -19,6 +19,7 @@ const GOOGLE_CATEGORY = '1167';
 
 export function GET() {
   const items = products
+    .filter(isBuyable)
     .map((p) => ({ p, pic: productPhoto(p) }))
     .filter(({ pic }) => !!pic.src)
     .map(({ p, pic }) => {

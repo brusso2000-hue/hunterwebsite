@@ -8,13 +8,41 @@ interface Props {
   label?: string;
 }
 const { product, size = 'md', block = false, label = 'Add to cart' } = Astro.props;
+// Products listed ahead of stock get a "Notify me" link to the contact form instead
+// of a cart button, so they cannot be ordered before they can ship.
+const notifyHref = `/contact/?topic=other&product=${encodeURIComponent(`Notify me: ${product.name} (${product.sku})`)}#quote`;
 ---
 
-<button
-  type="button"
-  class:list={['btn btn--primary snipcart-add-item', { 'btn--sm': size === 'sm', 'btn--block': block }]}
-  aria-label={`Add ${product.name} to cart`}
-  {...snipcartAttrs(product)}
->
-  {label}
-</button>
+{product.comingSoon ? (
+  <a
+    class:list={['btn btn--primary', { 'btn--sm': size === 'sm', 'btn--block': block }]}
+    href={notifyHref}
+    aria-label={`Notify me when ${product.name} is in stock`}
+    data-notify={product.id}
+    data-notify-name={product.name}
+  >
+    Notify me
+  </a>
+) : (
+  <button
+    type="button"
+    class:list={['btn btn--primary snipcart-add-item', { 'btn--sm': size === 'sm', 'btn--block': block }]}
+    aria-label={`Add ${product.name} to cart`}
+    {...snipcartAttrs(product)}
+  >
+    {label}
+  </button>
+)}
+
+<script>
+  // GA4: one "notify_me_click" per click, with the part number, so interest in a
+  // product that is not on sale yet can be counted per item.
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement | null)?.closest<HTMLElement>('[data-notify]');
+    if (!a) return;
+    const w = window as any;
+    if (typeof w.gtag === 'function') {
+      w.gtag('event', 'notify_me_click', { item_id: a.dataset.notify, item_name: a.dataset.notifyName });
+    }
+  });
+</script>

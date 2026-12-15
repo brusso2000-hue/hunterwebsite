@@ -73,7 +73,7 @@ const schema = [
       url: canonical,
       priceCurrency: 'USD',
       price: p.price.toFixed(2),
-      availability: 'https://schema.org/InStock',
+      availability: p.comingSoon ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
       seller: { '@type': 'Organization', name: SITE.name },
       shippingDetails: SHIPPING_DETAILS,
@@ -142,19 +142,32 @@ const schema = [
 
           <div class="price-row">
             <span class="price">{fmtPrice(p.price)}</span>
-            <span class="mono stock">In stock · ships same day from NJ</span>
+            {p.comingSoon
+              ? <span class="mono stock stock--soon">{p.comingSoon} · not yet shipping</span>
+              : <span class="mono stock">In stock · ships same day from NJ</span>}
           </div>
-          <div class="ctas" data-buy>
+          {p.comingSoon && (
+            <>
+              <div class="ctas">
+                <AddToCart product={p} />
+              </div>
+              <ul class="terms">
+                <li><strong>Not on sale yet.</strong> Our first shipment is on its way. Choose Notify me and we will email you when it is in stock.</li>
+                <li><strong>Questions?</strong> Call <a href={SITE.phoneHref}>{SITE.phone}</a> or <a href={quoteHref('technical')}>send us a message</a>.</li>
+              </ul>
+            </>
+          )}
+          <div class="ctas" data-buy hidden={!!p.comingSoon}>
             <div class="qty" data-qty-stepper>
               <button type="button" aria-label="Decrease quantity" data-step="-1">−</button>
               <label class="sr-only" for="buy-qty">Quantity</label>
               <input id="buy-qty" type="number" min="1" max="999" step="1" value="1" inputmode="numeric" />
               <button type="button" aria-label="Increase quantity" data-step="1">+</button>
             </div>
-            <AddToCart product={p} />
+            {!p.comingSoon && <AddToCart product={p} />}
             <a class="btn" href={quoteHref('quote')} data-quote-link>Get a quote</a>
           </div>
-          <ul class="terms">
+          <ul class="terms" hidden={!!p.comingSoon}>
             <li><strong>Ships today.</strong> Order by {POLICY.sameDayCutoff} on a business day and it leaves Flemington, NJ that afternoon.</li>
             <li><strong>Pay by card or PO.</strong> Check out with a credit card, or <a href={quoteHref('po')} data-quote-link>send a purchase order</a>.</li>
             <li><strong>Free returns for {POLICY.returnDays} days.</strong> We pay return shipping. No restocking fee.</li>
@@ -354,6 +367,8 @@ const schema = [
   .price-row { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; padding-top: 14px; border-top: 1px solid var(--line); }
   .price { font-family: var(--sans); font-size: 30px; font-weight: 500; color: var(--ink); letter-spacing: -0.02em; }
   .stock { font-size: 13px; color: var(--ok); }
+  .stock--soon { color: var(--text-3); }
+  .ctas[hidden], .terms[hidden] { display: none; }
   .ctas { display: flex; gap: 10px; flex-wrap: wrap; align-items: stretch; }
   .qty { display: inline-flex; border: 1px solid var(--line-3); border-radius: var(--radius); background: #fff; overflow: hidden; }
   .qty button { width: 40px; border: 0; background: transparent; font-size: 20px; line-height: 1; color: var(--ink); cursor: pointer; }

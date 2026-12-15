@@ -29,6 +29,14 @@ export interface Product {
   sections?: ProductSection[];
   /** Optional FAQ, rendered on the page and as FAQPage schema. */
   faq?: { q: string; a: string }[];
+  /**
+   * Set while stock is still on its way. The product gets a page, a price and a
+   * "Notify me" button, but no add-to-cart button, and it is left out of the
+   * Snipcart crawler and the Merchant Center feed so it cannot be ordered.
+   * The text is the status line shown to visitors, e.g. "Arriving early 2027".
+   * Delete the field to put the product on sale.
+   */
+  comingSoon?: string;
 }
 
 export interface ProductSection {
@@ -41,6 +49,11 @@ export interface ProductSection {
 }
 
 export const products = raw as Product[];
+
+/** False for products listed ahead of stock (see Product.comingSoon). */
+export function isBuyable(p: Product): boolean {
+  return !p.comingSoon;
+}
 
 // Snipcart validates cart prices against this URL (apex host, no redirect).
 export const SNIPCART_CRAWL_URL = 'https://hunterproducts.com/products.json';

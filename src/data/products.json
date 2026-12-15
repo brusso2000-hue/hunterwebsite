@@ -1791,5 +1791,200 @@
     "longDescription": "Replacement safety viewing glass for the Model 1210BCG blast cabinet.\n\nFits the Model 1210BCG blast cabinet (AB2005) used with the Micro-Jet 200.",
     "applications": ["Electronics & PCB", "Manufacturing"],
     "kind": "part"
+  },
+  {
+    "id": "RS-1101",
+    "name": "Polyimide Masking Tape, 1/4 in",
+    "price": 7.5,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking around the area you plate. 1/4 in (6 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 40,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-quarter-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1101",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1/4 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1/4 in x 36 yd, {price} | Plating Prep",
+    "metaDescription": "1/4 in (6 mm) polyimide tape with silicone adhesive for masking contacts, pads and traces before brush plating. 36 yd roll. {price}. From Hunter Products.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1101"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1/4 in (6 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Brush plating puts metal only where the pen tip touches. Masking keeps the plating solution off everything next to it. Use this polyimide tape to cover adjacent contacts, pads and traces while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/4 in width suits edge connector fingers and the narrow gaps between pads. For larger areas, see the 1/2 in (RS-1102) and 1 in (RS-1103) rolls.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027"
+  },
+  {
+    "id": "RS-1102",
+    "name": "Polyimide Masking Tape, 1/2 in",
+    "price": 12.5,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking around the area you plate. 1/2 in (12 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 60,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-half-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1102",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1/2 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1/2 in x 36 yd, {price} | Plating Prep",
+    "metaDescription": "1/2 in (12 mm) polyimide tape with silicone adhesive for masking contacts, pads and traces before brush plating. 36 yd roll. {price}. From Hunter Products.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1102"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1/2 in (12 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Brush plating puts metal only where the pen tip touches. Masking keeps the plating solution off everything next to it. Use this polyimide tape to cover adjacent contacts, pads and traces while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/2 in width is the general-purpose size for masking around a connector or a group of pads. Also available in 1/4 in (RS-1101) for tight spots and 1 in (RS-1103) for large areas.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027"
+  },
+  {
+    "id": "RS-1103",
+    "name": "Polyimide Masking Tape, 1 in",
+    "price": 22,
+    "url": "https://hunterproducts.com/products.json",
+    "taxable": false,
+    "description": "Polyimide tape for masking around the area you plate. 1 in (25 mm) wide, 36 yd (33 m) roll, silicone adhesive.",
+    "dimensions": {
+      "weight": 100,
+      "width": 10,
+      "height": 3,
+      "length": 10
+    },
+    "slug": "polyimide-masking-tape-one-inch",
+    "category": "accessories",
+    "kind": "consumable",
+    "sku": "RS-1103",
+    "h1": "Polyimide Masking Tape for Selective Plating, 1 in x 36 yd",
+    "metaTitle": "Polyimide Masking Tape 1 in x 36 yd, {price} | Plating Prep",
+    "metaDescription": "1 in (25 mm) polyimide tape with silicone adhesive for masking contacts, pads and traces before brush plating. 36 yd roll. {price}. From Hunter Products.",
+    "specs": [
+      [
+        "Part No.",
+        "RS-1103"
+      ],
+      [
+        "Material",
+        "Polyimide film"
+      ],
+      [
+        "Adhesive",
+        "Silicone, one side"
+      ],
+      [
+        "Width",
+        "1 in (25 mm)"
+      ],
+      [
+        "Length",
+        "36 yd (33 m)"
+      ],
+      [
+        "Color",
+        "Amber"
+      ],
+      [
+        "Temperature rating",
+        "260°C (500°F), manufacturer's rating"
+      ],
+      [
+        "Country of origin",
+        "China"
+      ],
+      [
+        "Used with",
+        "All Micro-Metallizer plating pens"
+      ]
+    ],
+    "longDescription": "Brush plating puts metal only where the pen tip touches. Masking keeps the plating solution off everything next to it. Use this polyimide tape to cover adjacent contacts, pads and traces while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1 in width covers large areas of a board or part in one strip. Also available in 1/4 in (RS-1101) and 1/2 in (RS-1102) for finer masking.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "applications": [
+      "Electronics & PCB",
+      "Aerospace & Defense"
+    ],
+    "comingSoon": "Arriving early 2027"
   }
 ]
