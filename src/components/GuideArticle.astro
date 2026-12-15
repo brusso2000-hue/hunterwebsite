@@ -166,6 +166,11 @@ const tableId = (t: GuideTable) => t.caption;
             </div>
           )}
           {s.note && <p class="note">{s.note}</p>}
+          {s.links && (
+            <ul class="sec-links">
+              {s.links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+            </ul>
+          )}
         </section>
         {si === buyAfter && (
           <section class="order" aria-label="Order the parts for this job">
@@ -333,6 +338,8 @@ const tableId = (t: GuideTable) => t.caption;
   .tbl tbody th { color: var(--ink); font-weight: 550; }
   .tbl tbody tr:last-child > * { border-bottom: 0; }
   .note { font-size: 14px; color: var(--text-3); max-width: 70ch; }
+  .sec-links { display: grid; gap: 8px; padding-left: 1.1em; }
+  .sec-links a { color: var(--brand-dk); font-weight: 550; }
 
   .faq { display: grid; border: 1px solid var(--line); }
   .faq details + details { border-top: 1px solid var(--line); }
