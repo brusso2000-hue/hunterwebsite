@@ -605,6 +605,16 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: 'Single pads, test points and holes',
+        paragraphs: [
+          "A single pad, test point, via or plated hole is quicker to mask with a pre-cut polyimide masking dot than with a piece of tape cut to fit. Peel a dot off the roll, press it down and seal the edge.",
+        ],
+        links: [
+          ['Polyimide masking dots: masking single pads, test points and vias', '/guides/polyimide-masking-dots-for-plating/'],
+          ['Polyimide Masking Dots, 1/4 in, Roll of 1,000 (RS-1105)', '/products/polyimide-masking-dots-quarter-inch/'],
+        ],
+      },
+      {
         heading: 'Step by step',
         steps: [
           {
@@ -674,7 +684,145 @@ export const GUIDES: Guide[] = [
       },
     ],
     products: ['contact-repair-kit', 'gold-24k-plating-pen', 'nickel-plating-pen', 'absorbent-degreaser-plating-pen'],
-    related: ['pcb-gold-finger-repair', 'gold-plating-connector-pins', 'restore-pcb-pad-solderability', 'gold-plating-pen-guide'],
+    related: ['polyimide-masking-dots-for-plating', 'pcb-gold-finger-repair', 'gold-plating-connector-pins', 'restore-pcb-pad-solderability', 'gold-plating-pen-guide'],
+    updated: '2026-12-15',
+  },
+
+  {
+    slug: 'polyimide-masking-dots-for-plating',
+    label: 'Polyimide masking dots',
+    h1: 'Polyimide masking dots: how to mask single PCB pads, test points and vias for plating',
+    metaTitle: 'Polyimide Masking Dots for PCB Pads, Vias and Test Points',
+    metaDescription:
+      'How to use polyimide masking dots to cover single PCB pads, test points, vias and contacts during brush plating and rework. When a dot beats tape.',
+    eyebrow: 'Electronics & PCB',
+    lede: "A plating pen deposits metal only where the tip touches, so most jobs need no masking. On a crowded board, a pre-cut polyimide masking dot covers one pad, test point or via in a second, with no cutting.",
+    answer:
+      "Polyimide masking dots are pre-cut round discs of polyimide film with a silicone adhesive, sold on a roll. Use them to cover a single PCB pad, test point, via, plated hole or contact that must stay clean during brush plating or rework. Press the dot down on a clean, dry surface, seal the edge, plate the area beside it, wipe with a clean cloth and peel the dot off slowly.",
+    sections: [
+      {
+        heading: 'What polyimide masking dots are',
+        paragraphs: [
+          "A polyimide masking dot is a small round disc of amber polyimide film with a silicone adhesive on one side. It is the same material as polyimide masking tape, die-cut into circles and supplied on a roll so each dot peels off ready to use.",
+          "The same product goes by several names. Suppliers list it as polyimide dots, polyimide masking discs, high temperature masking dots or masking dots for PCB work. They all describe the same thing: a round piece of polyimide tape sized to cover one small feature.",
+        ],
+      },
+      {
+        heading: 'When you need a masking dot, and when you do not',
+        paragraphs: [
+          "Most plating pen work needs no masking at all. The solution is held in the pen tip and metal deposits only where the tip touches the part. A pad or contact with room around it needs careful pen work and nothing else.",
+          "Dots earn their place on tight or crowded work, where the thing you want to protect is small, round and close to the repair.",
+        ],
+        list: [
+          "A single pad next to the one you are plating, where a slip of the pen would touch it",
+          "A test point that must keep its original finish",
+          "A via or plated hole beside the repair that should stay free of solution",
+          "One contact in a group, when the contacts around it are being plated",
+          "Repeat work, where the same spots are covered on every board",
+        ],
+      },
+      {
+        heading: 'Masking dots or masking tape',
+        paragraphs: [
+          "Dots and tape are the same material in two shapes. A dot covers a spot. A strip of tape covers a line or an area. Cutting a small square of tape for every pad is slow and leaves corners that lift, which is the job a pre-cut dot does better.",
+        ],
+        table: {
+          caption: 'Polyimide masking dots or tape, by job',
+          head: ['Job', 'Use', 'Why'],
+          rows: [
+            ['Single pad or test point', 'Dots', 'One dot covers it, with no cutting'],
+            ['Via or plated hole', 'Dots', 'A round dot covers a round feature and seals all the way around'],
+            ['One contact among several', 'Dots', 'Covers the contact without covering its neighbors'],
+            ['A row of edge connector fingers', 'Tape', 'One strip runs the length of the row'],
+            ['A long, straight edge on the deposit', 'Tape', 'The tape edge gives the straight line'],
+            ['A group of components or a large area', 'Tape', 'A wide strip covers it in one piece'],
+            ['A pad or contact with room around it', 'Neither', 'The pen plates only where the tip touches'],
+          ],
+        },
+        links: [
+          ['Polyimide Masking Dots, 1/4 in, Roll of 1,000 (RS-1105)', '/products/polyimide-masking-dots-quarter-inch/'],
+          ['Polyimide Masking Tape, 1/4 in (RS-1101)', '/products/polyimide-masking-tape-quarter-inch/'],
+          ['Polyimide Masking Tape, 1/2 in (RS-1102)', '/products/polyimide-masking-tape-half-inch/'],
+          ['Polyimide Masking Tape, 1 in (RS-1103)', '/products/polyimide-masking-tape-one-inch/'],
+          ['How to mask for brush plating', '/guides/masking-for-brush-plating/'],
+        ],
+      },
+      {
+        heading: 'How to apply and remove polyimide masking dots',
+        steps: [
+          {
+            title: 'Start clean and dry',
+            text: "A dot only seals on a clean, dry surface. Wipe away dust, oils and flux residue with a clean, lint-free cloth before you mask.",
+          },
+          {
+            title: 'Place the dot',
+            text: "Peel one dot off the roll with tweezers and center it over the pad, test point or hole you want to protect. Check that it does not overlap the area you are about to plate.",
+          },
+          {
+            title: 'Seal the edge',
+            text: "Press the dot down from the center out, then run a fingernail or a plastic tool around the edge. A sealed edge is what stops solution from creeping underneath.",
+          },
+          {
+            title: 'Plate as usual',
+            text: "Run your normal pen sequence on the exposed area: degrease at 10 to 12V, nickel at 5 to 6V if copper is showing, then gold at 6 to 8V or the finish metal you are using. Wipe with a clean cloth between steps.",
+          },
+          {
+            title: 'Wipe, then peel',
+            text: "Wipe the area once more with a clean cloth. Lift one edge of the dot with tweezers and peel it back slowly at a low angle. Check the surface that was covered and the edge of the deposit.",
+          },
+        ],
+      },
+      {
+        heading: 'Common mistakes with masking dots',
+        list: [
+          "Sticking a dot on a dirty or damp surface, so the edge never seals",
+          "Leaving the edge unpressed, which lets solution creep under the dot",
+          "Letting the dot overlap part of the pad or contact you meant to plate",
+          "Using a dot smaller than the feature, so the rim of the pad or hole is left exposed",
+          "Cutting squares of tape for round features when a pre-cut dot is quicker and has no corners to lift",
+          "Pulling the dot off fast and straight up, instead of slowly at a low angle",
+          "Masking jobs that do not need it, when careful pen work would be quicker",
+        ],
+      },
+      {
+        heading: 'Dot size and availability',
+        paragraphs: [
+          "Hunter polyimide masking dots are 1/4 in across, amber, with a silicone adhesive, and come 1,000 dots to a roll. A 1/4 in dot suits single pads, test points, vias and small plated holes. For anything longer or wider than one dot, use tape.",
+        ],
+        note: 'Hunter polyimide masking dots are a new item and are not on sale yet. The product page has a Notify me button.',
+        links: [
+          ['Polyimide Masking Dots, 1/4 in, Roll of 1,000 (RS-1105)', '/products/polyimide-masking-dots-quarter-inch/'],
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What are polyimide masking dots used for?',
+        a: "They cover one small feature, such as a PCB pad, test point, via, plated hole or single contact, so it stays clean while the area beside it is plated, soldered or reworked.",
+      },
+      {
+        q: 'Are polyimide dots the same as Kapton dots?',
+        a: "Kapton is DuPont's brand name for polyimide film. Polyimide dots are often called Kapton dots, and they are used the same way for masking.",
+      },
+      {
+        q: 'Do I need masking dots for brush plating?',
+        a: "Usually not. Metal deposits only where the pen tip touches, so most jobs need no masking. Dots help on crowded boards, where a pad, test point or via sits right beside the spot you are plating.",
+      },
+      {
+        q: 'Should I use masking dots or masking tape on a PCB?',
+        a: "Use dots for single round features: one pad, one test point, one via or one contact. Use tape for a row of edge connector fingers, a long straight edge or a large area.",
+      },
+      {
+        q: 'How do I stop plating solution getting under a masking dot?',
+        a: "Apply the dot to a clean, dry surface and press the edge down all the way around before you plate. Solution creeps under edges that are not sealed.",
+      },
+      {
+        q: 'What size masking dot do I need for a PCB pad or test point?',
+        a: "Pick a dot that covers the whole feature with a margin of film around it to seal. Hunter dots are 1/4 in across, which suits single pads, test points, vias and small plated holes.",
+      },
+    ],
+    products: ['contact-repair-kit', 'gold-24k-plating-pen', 'nickel-plating-pen', 'absorbent-degreaser-plating-pen'],
+    related: ['masking-for-brush-plating', 'restore-pcb-pad-solderability', 'pcb-gold-finger-repair', 'gold-plating-connector-pins'],
     updated: '2026-12-15',
   },
 
@@ -714,11 +862,13 @@ export const GUIDES: Guide[] = [
       {
         heading: "Protecting nearby components",
         paragraphs: [
-          "On a populated board, cover the components and pads next to the one you are re-tinning with polyimide masking tape. It keeps solution off parts that do not need it and gives you a clean edge to work up to.",
+          "On a populated board, cover the components and pads next to the one you are re-tinning with polyimide masking tape. It keeps solution off parts that do not need it and gives you a clean edge to work up to. A 1/4 in polyimide masking dot covers a single neighboring pad or test point without cutting tape.",
         ],
         links: [
           ["How to mask for brush plating", "/guides/masking-for-brush-plating/"],
           ["Polyimide Masking Tape, 1/2 in (RS-1102)", "/products/polyimide-masking-tape-half-inch/"],
+          ["Polyimide masking dots: masking single pads, test points and vias", "/guides/polyimide-masking-dots-for-plating/"],
+          ["Polyimide Masking Dots, 1/4 in, Roll of 1,000 (RS-1105)", "/products/polyimide-masking-dots-quarter-inch/"],
         ],
       },
       {
