@@ -471,8 +471,12 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
           var queued = false;
           function later() { if (queued) return; queued = true; setTimeout(function () { queued = false; sync(); }, 60); }
           try { Snipcart.store.subscribe(later); } catch (e) {}
-          var root = document.getElementById('snipcart');
-          if (root && 'MutationObserver' in window) new MutationObserver(later).observe(root, { childList: true, subtree: true });
+          ['item.added', 'item.removed', 'item.updated', 'theme.routechanged', 'cart.ready'].forEach(function (ev) {
+            try { Snipcart.events.on(ev, later); } catch (e) {}
+          });
+          // Snipcart redraws the cart on its own schedule and can mount it after this runs,
+          // so also re-check on a slow timer. sync() is two DOM lookups when nothing changed.
+          setInterval(sync, 700);
           later();
         });
       </script>
