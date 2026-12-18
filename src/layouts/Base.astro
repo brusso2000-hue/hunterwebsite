@@ -411,9 +411,9 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
           }
           function build() {
             var a = TAPE_OFFER.attrs;
-            var box = document.createElement('li');
+            var box = document.createElement('div');
             box.id = ID;
-            box.style.cssText = 'list-style:none;display:flex;gap:12px;align-items:center;justify-content:space-between;margin:16px 32px;padding:12px 14px;border:1px dashed #9aa7ad;background:#fff;font-size:14px;line-height:1.35;color:#1c2a30;';
+            box.style.cssText = 'display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0 0 20px;padding:12px 14px;border:1px dashed #9aa7ad;background:#fff;font-size:14px;line-height:1.35;color:#1c2a30;';
             var text = document.createElement('div');
             var name = document.createElement('strong');
             name.style.cssText = 'display:block;font-weight:700;margin-bottom:3px;';
@@ -456,9 +456,16 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
               // Editable cart only (not the read-only summary shown during checkout).
               var list = root.querySelector('.snipcart-cart__content .snipcart-item-list');
               if (!list || !list.parentNode || !wanted()) { if (have && !busy) have.remove(); return; }
-              // Last row of the item list, so it sits right under the items.
-              if (have && have.parentNode === list && !have.nextElementSibling) return;
-              list.appendChild(have || build());
+              // Top of the cart footer, right above the shipping, tax and total lines.
+              // If the footer is not there, fall back to just under the item list.
+              var foot = root.querySelector('.snipcart-cart__content .snipcart-cart__footer');
+              if (foot) {
+                if (have && have.parentNode === foot && !have.previousElementSibling) return;
+                foot.insertBefore(have || build(), foot.firstChild);
+              } else {
+                if (have && have.previousElementSibling === list) return;
+                list.parentNode.insertBefore(have || build(), list.nextSibling);
+              }
             } catch (e) { /* never break the cart */ }
           }
           var queued = false;
