@@ -3,6 +3,19 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, GOOGLE_ADS_ID, GOOGLE_ADS_LABELS, GA4_ID, SNIPCART_PUBLIC_KEY, FORMSPREE_ENDPOINT } from '../lib/site';
+import { products, TAPE_ADDON, getsTapeAddOn, snipcartAttrs, fmtPrice } from '../lib/catalog';
+
+// Cart add-on: a roll of masking tape offered inside the cart when it holds a kit or a
+// gold pen and no tape yet. Null turns the offer off (e.g. while the tape is not on sale).
+const TAPE_OFFER = products.some(getsTapeAddOn)
+  ? {
+      triggers: products.filter(getsTapeAddOn).map((p) => p.id),
+      tapeIds: products.filter((p) => p.id.startsWith('RS-110') && p.kind === 'consumable' && /tape/i.test(p.name)).map((p) => p.id),
+      attrs: snipcartAttrs(TAPE_ADDON),
+      price: fmtPrice(TAPE_ADDON.price),
+      note: 'Polyimide, 1/4 in x 36 yd.' + (TAPE_ADDON.shipsFrom ? ` Ships starting ${TAPE_ADDON.shipsFrom}.` : ''),
+    }
+  : null;
 
 interface Props {
   title: string;
@@ -374,6 +387,87 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
       <slot />
     </main>
     <Footer />
+
+    <!-- Cart add-on: "Add masking tape" strip under the item list in the Snipcart cart.
+         Added from outside Snipcart's templates, so if their markup changes the strip
+         simply does not show and the cart itself is untouched. -->
+    {TAPE_OFFER && (
+      <script is:inline define:vars={{ TAPE_OFFER, GA4_ID }}>
+        document.addEventListener('snipcart.ready', function () {
+          if (typeof Snipcart === 'undefined') return;
+          var ID = 'hp-cart-addon';
+          var busy = false;
+          function cartIds() {
+            try {
+              var cart = Snipcart.store.getState().cart || {};
+              var list = (cart.items && (cart.items.items || cart.items)) || [];
+              return Array.isArray(list) ? list.map(function (it) { return it.id; }) : [];
+            } catch (e) { return []; }
+          }
+          function wanted() {
+            var ids = cartIds();
+            return ids.some(function (id) { return TAPE_OFFER.triggers.indexOf(id) !== -1; })
+              && !ids.some(function (id) { return TAPE_OFFER.tapeIds.indexOf(id) !== -1; });
+          }
+          function build() {
+            var a = TAPE_OFFER.attrs;
+            var box = document.createElement('div');
+            box.id = ID;
+            box.style.cssText = 'display:flex;gap:12px;align-items:center;justify-content:space-between;margin:12px 0;padding:12px 14px;border:1px dashed #9aa7ad;background:#fff;font-size:14px;line-height:1.35;color:#1c2a30;';
+            var text = document.createElement('div');
+            var name = document.createElement('strong');
+            name.textContent = 'Add masking tape, ' + TAPE_OFFER.price;
+            var note = document.createElement('div');
+            note.style.cssText = 'font-size:13px;color:#52636b;';
+            note.textContent = TAPE_OFFER.note;
+            text.appendChild(name); text.appendChild(note);
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = 'Add';
+            btn.style.cssText = 'flex:none;padding:8px 16px;border:1px solid #1c2a30;background:#1c2a30;color:#fff;font:inherit;font-weight:600;cursor:pointer;';
+            btn.addEventListener('click', function () {
+              if (busy) return;
+              busy = true; btn.disabled = true; btn.textContent = 'Adding…';
+              try { if (GA4_ID && typeof window.gtag === 'function') window.gtag('event', 'addon_click', { send_to: GA4_ID, item_id: a['data-item-id'], placement: 'cart' }); } catch (e) {}
+              Snipcart.api.cart.items.add({
+                id: a['data-item-id'],
+                name: a['data-item-name'],
+                price: Number(a['data-item-price']),
+                url: a['data-item-url'],
+                description: a['data-item-description'],
+                image: a['data-item-image'],
+                taxable: false,
+                quantity: 1,
+                weight: Number(a['data-item-weight']) || undefined,
+                width: Number(a['data-item-width']) || undefined,
+                height: Number(a['data-item-height']) || undefined,
+                length: Number(a['data-item-length']) || undefined,
+              }).catch(function () { btn.disabled = false; btn.textContent = 'Add'; }).then(function () { busy = false; sync(); });
+            });
+            box.appendChild(text); box.appendChild(btn);
+            return box;
+          }
+          function sync() {
+            try {
+              var root = document.getElementById('snipcart');
+              if (!root) return;
+              var have = document.getElementById(ID);
+              // Editable cart only (not the read-only summary shown during checkout).
+              var list = root.querySelector('.snipcart-cart__content .snipcart-item-list');
+              if (!list || !list.parentNode || !wanted()) { if (have && !busy) have.remove(); return; }
+              if (have && have.previousElementSibling === list) return;
+              list.parentNode.insertBefore(have || build(), list.nextSibling);
+            } catch (e) { /* never break the cart */ }
+          }
+          var queued = false;
+          function later() { if (queued) return; queued = true; setTimeout(function () { queued = false; sync(); }, 60); }
+          try { Snipcart.store.subscribe(later); } catch (e) {}
+          var root = document.getElementById('snipcart');
+          if (root && 'MutationObserver' in window) new MutationObserver(later).observe(root, { childList: true, subtree: true });
+          later();
+        });
+      </script>
+    )}
 
     <script is:inline define:vars={{ SNIPCART_PUBLIC_KEY }}>
       window.SnipcartSettings = {

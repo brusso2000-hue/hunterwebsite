@@ -1,0 +1,46 @@
+---
+// One-line add-on under the buy buttons on kit and gold pen pages: a roll of
+// 1/4 in polyimide masking tape, added to the cart with its own button.
+// The same offer is shown inside the cart (see "Cart add-on" in Base.astro).
+import AddToCart from './AddToCart.astro';
+import { TAPE_ADDON, fmtPrice, productUrl } from '../lib/catalog';
+import { productPhoto } from '../lib/photos';
+
+const t = TAPE_ADDON;
+const photo = productPhoto(t);
+---
+
+<div class="addon" data-addon="page">
+  {photo.src && <img class="addon-img" src={encodeURI(photo.src)} alt="" width="56" height="56" loading="lazy" decoding="async" />}
+  <div class="addon-text">
+    <p class="addon-name">Add masking tape <span class="mono addon-price">{fmtPrice(t.price)}</span></p>
+    <p class="addon-note">
+      Polyimide, 1/4 in x 36 yd. Keeps solution off the contacts next to the one you plate.
+      {t.shipsFrom && <> Ships starting {t.shipsFrom}.</>}
+      <a href={productUrl(t)}>Details</a>
+    </p>
+  </div>
+  <AddToCart product={t} size="sm" label="Add" />
+</div>
+
+<script>
+  // GA4: which placement the add-on was clicked from (the add itself is counted
+  // once as add_to_cart from Snipcart's item.added event).
+  document.addEventListener('click', (e) => {
+    const box = (e.target as HTMLElement | null)?.closest<HTMLElement>('[data-addon]');
+    if (!box || !(e.target as HTMLElement).closest('.snipcart-add-item')) return;
+    const w = window as any;
+    if (typeof w.gtag === 'function') w.gtag('event', 'addon_click', { item_id: 'RS-1101', placement: box.dataset.addon });
+  });
+</script>
+
+<style>
+  .addon { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 12px; border: 1px dashed var(--line-3); background: #fff; }
+  .addon-img { width: 56px; height: 56px; object-fit: cover; border: 1px solid var(--line); }
+  .addon-text { display: grid; gap: 2px; }
+  .addon-name { margin: 0; font-size: 15px; font-weight: 650; color: var(--ink); }
+  .addon-price { font-weight: 500; margin-left: 6px; }
+  .addon-note { margin: 0; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+  .addon-note a { color: var(--brand-dk); white-space: nowrap; }
+  @media (max-width: 420px) { .addon { grid-template-columns: minmax(0, 1fr) auto; } .addon-img { display: none; } }
+</style>

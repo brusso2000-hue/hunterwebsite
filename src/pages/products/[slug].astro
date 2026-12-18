@@ -6,6 +6,7 @@ import CatalogTree from '../../components/CatalogTree.astro';
 import Photo from '../../components/Photo.astro';
 import AddToCart from '../../components/AddToCart.astro';
 import BoughtTogether from '../../components/BoughtTogether.astro';
+import TapeAddOn from '../../components/TapeAddOn.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import QuoteForm from '../../components/QuoteForm.astro';
 import PlatingVideo from '../../components/PlatingVideo.astro';
@@ -19,6 +20,7 @@ import {
   fmtPrice,
   metaFor,
   productUrl,
+  getsTapeAddOn,
   slugify,
   type Product,
 } from '../../lib/catalog';
@@ -172,6 +174,7 @@ const schema = [
             {!p.comingSoon && <AddToCart product={p} />}
             <a class="btn" href={quoteHref('quote')} data-quote-link>Get a quote</a>
           </div>
+          {getsTapeAddOn(p) && <TapeAddOn />}
           <ul class="terms" hidden={!!p.comingSoon}>
             {p.shipsFrom
               ? <li><strong>Ships starting {p.shipsFrom}.</strong> New item. Order now and it leaves Flemington, NJ on {p.shipsFrom}.</li>
