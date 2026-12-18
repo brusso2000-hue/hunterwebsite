@@ -43,6 +43,12 @@ export interface Product {
    * "related products" on other product pages. Delete the field to list it.
    */
   unlisted?: boolean;
+  /**
+   * On sale, but first stock has not landed yet. The page shows "Ships starting <date>"
+   * in place of the same-day shipping claim, and the product stays out of the Merchant
+   * Center feed. Delete the field once stock is on the shelf.
+   */
+  shipsFrom?: string;
 }
 
 export interface ProductSection {
