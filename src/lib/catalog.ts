@@ -140,6 +140,15 @@ export function byId(id: string): Product {
   return p;
 }
 
+/** The roll of masking tape offered as an add-on with kits and gold pens. */
+export const TAPE_ADDON = byId('RS-1101');
+
+/** Kits and gold pens: the purchases the masking tape add-on is offered with. */
+export function getsTapeAddOn(p: Product): boolean {
+  if (!isBuyable(TAPE_ADDON) || !isBuyable(p)) return false;
+  return p.category === 'kits' || (p.category === 'pen' && p.slug.startsWith('gold-'));
+}
+
 export function productUrl(p: Product): string {
   return `/products/${p.slug}/`;
 }
