@@ -1850,7 +1850,7 @@
         "All Micro-Metallizer plating pens"
       ]
     ],
-    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/4 in width is the one to reach for on edge connector fingers and the narrow gaps between pads, where a wider strip would cover the contact you are trying to plate.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/4 in width is the one to reach for on edge connector fingers and the narrow gaps between pads, where a wider strip would cover the contact you are trying to plate.",
     "sections": [
       {
         "heading": "When to mask for brush plating",
@@ -1944,18 +1944,13 @@
       {
         "q": "What size is the roll?",
         "a": "1/4 in (6 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/2 in (RS-1102) and 1 in (RS-1103)."
-      },
-      {
-        "q": "When will it be in stock?",
-        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
       }
     ],
     "applications": [
       "Electronics & PCB",
       "Aerospace & Defense"
     ],
-    "comingSoon": "Arriving early 2027",
-    "unlisted": true
+    "shipsFrom": "December 21"
   },
   {
     "id": "RS-1102",
@@ -2015,7 +2010,7 @@
         "All Micro-Metallizer plating pens"
       ]
     ],
-    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/2 in width is the general-purpose size: wide enough to protect the area around a connector or a group of pads in one strip, narrow enough to place accurately.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1/2 in width is the general-purpose size: wide enough to protect the area around a connector or a group of pads in one strip, narrow enough to place accurately.",
     "sections": [
       {
         "heading": "When to mask for brush plating",
@@ -2109,18 +2104,13 @@
       {
         "q": "What size is the roll?",
         "a": "1/2 in (12 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/4 in (RS-1101) and 1 in (RS-1103)."
-      },
-      {
-        "q": "When will it be in stock?",
-        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
       }
     ],
     "applications": [
       "Electronics & PCB",
       "Aerospace & Defense"
     ],
-    "comingSoon": "Arriving early 2027",
-    "unlisted": true
+    "shipsFrom": "December 21"
   },
   {
     "id": "RS-1103",
@@ -2180,7 +2170,7 @@
         "All Micro-Metallizer plating pens"
       ]
     ],
-    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1 in width covers large areas of a board or part in one strip, such as a row of components beside the contacts you are plating.\n\nThis is a new item for Hunter Products and our first shipment is on its way. It is not on sale yet. Choose Notify me and we will email you when it is in stock.",
+    "longDescription": "Polyimide masking tape keeps plating solution off the parts of a board or component you do not want plated. Use it to cover adjacent gold fingers, pads, traces and components while you plate with a Micro-Metallizer pen, then peel it off when the repair is done.\n\nThe 1 in width covers large areas of a board or part in one strip, such as a row of components beside the contacts you are plating.",
     "sections": [
       {
         "heading": "When to mask for brush plating",
@@ -2274,18 +2264,13 @@
       {
         "q": "What size is the roll?",
         "a": "1 in (25 mm) wide and 36 yd (33 m) long. The same tape also comes in 1/4 in (RS-1101) and 1/2 in (RS-1102)."
-      },
-      {
-        "q": "When will it be in stock?",
-        "a": "Our first shipment is due in early 2027. Choose Notify me on this page and we will email you when it arrives."
       }
     ],
     "applications": [
       "Electronics & PCB",
       "Aerospace & Defense"
     ],
-    "comingSoon": "Arriving early 2027",
-    "unlisted": true
+    "shipsFrom": "December 21"
   },
   {
     "id": "RS-1105",

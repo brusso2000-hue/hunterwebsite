@@ -597,7 +597,7 @@ export const GUIDES: Guide[] = [
             ['RS-1103', '1 in (25 mm)', '36 yd (33 m)', 'Covering large areas of a board or part in one strip'],
           ],
         },
-        note: 'Hunter polyimide masking tape is a new item. First stock is due in early 2027, and each product page has a Notify me button.',
+        note: 'Hunter polyimide masking tape is a new item, sold by the roll in all three widths.',
         links: [
           ['Polyimide Masking Tape, 1/4 in (RS-1101)', '/products/polyimide-masking-tape-quarter-inch/'],
           ['Polyimide Masking Tape, 1/2 in (RS-1102)', '/products/polyimide-masking-tape-half-inch/'],

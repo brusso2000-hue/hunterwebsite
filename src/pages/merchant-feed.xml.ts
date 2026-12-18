@@ -19,7 +19,7 @@ const GOOGLE_CATEGORY = '1167';
 
 export function GET() {
   const items = products
-    .filter(isBuyable)
+    .filter((p) => isBuyable(p) && !p.shipsFrom)
     .map((p) => ({ p, pic: productPhoto(p) }))
     .filter(({ pic }) => !!pic.src)
     .map(({ p, pic }) => {

@@ -76,7 +76,7 @@ const schema = [
       url: canonical,
       priceCurrency: 'USD',
       price: p.price.toFixed(2),
-      availability: p.comingSoon ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+      availability: p.comingSoon ? 'https://schema.org/OutOfStock' : p.shipsFrom ? 'https://schema.org/PreOrder' : 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
       seller: { '@type': 'Organization', name: SITE.name },
       shippingDetails: SHIPPING_DETAILS,
@@ -147,7 +147,9 @@ const schema = [
             <span class="price">{fmtPrice(p.price)}</span>
             {p.comingSoon
               ? <span class="mono stock stock--soon">{p.comingSoon} · not yet shipping</span>
-              : <span class="mono stock">In stock · ships same day from NJ</span>}
+              : p.shipsFrom
+                ? <span class="mono stock">New item · ships starting {p.shipsFrom}</span>
+                : <span class="mono stock">In stock · ships same day from NJ</span>}
           </div>
           {p.comingSoon && (
             <>
@@ -171,7 +173,9 @@ const schema = [
             <a class="btn" href={quoteHref('quote')} data-quote-link>Get a quote</a>
           </div>
           <ul class="terms" hidden={!!p.comingSoon}>
-            <li><strong>Ships today.</strong> Order by {POLICY.sameDayCutoff} on a business day and it leaves Flemington, NJ that afternoon.</li>
+            {p.shipsFrom
+              ? <li><strong>Ships starting {p.shipsFrom}.</strong> New item. Order now and it leaves Flemington, NJ on {p.shipsFrom}.</li>
+              : <li><strong>Ships today.</strong> Order by {POLICY.sameDayCutoff} on a business day and it leaves Flemington, NJ that afternoon.</li>}
             <li><strong>Pay by card or PO.</strong> Check out with a credit card, or <a href={quoteHref('po')} data-quote-link>send a purchase order</a>.</li>
             <li><strong>Free returns for {POLICY.returnDays} days.</strong> We pay return shipping. No restocking fee.</li>
             <li><strong>Need paperwork first?</strong> <a href={quoteHref('quote')} data-quote-link>Request a formal quotation</a> or call <a href={SITE.phoneHref}>{SITE.phone}</a>.</li>
