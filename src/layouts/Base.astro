@@ -411,14 +411,15 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
           }
           function build() {
             var a = TAPE_OFFER.attrs;
-            var box = document.createElement('div');
+            var box = document.createElement('li');
             box.id = ID;
-            box.style.cssText = 'display:flex;gap:12px;align-items:center;justify-content:space-between;margin:12px 0;padding:12px 14px;border:1px dashed #9aa7ad;background:#fff;font-size:14px;line-height:1.35;color:#1c2a30;';
+            box.style.cssText = 'list-style:none;display:flex;gap:12px;align-items:center;justify-content:space-between;margin:16px 32px;padding:12px 14px;border:1px dashed #9aa7ad;background:#fff;font-size:14px;line-height:1.35;color:#1c2a30;';
             var text = document.createElement('div');
             var name = document.createElement('strong');
+            name.style.cssText = 'display:block;font-weight:700;margin-bottom:3px;';
             name.textContent = 'Add masking tape, ' + TAPE_OFFER.price;
             var note = document.createElement('div');
-            note.style.cssText = 'font-size:13px;color:#52636b;';
+            note.style.cssText = 'font-size:13px;line-height:1.35;color:#52636b;';
             note.textContent = TAPE_OFFER.note;
             text.appendChild(name); text.appendChild(note);
             var btn = document.createElement('button');
@@ -455,8 +456,9 @@ const ogImage = new URL(encodeURI(image), SITE.origin).href;
               // Editable cart only (not the read-only summary shown during checkout).
               var list = root.querySelector('.snipcart-cart__content .snipcart-item-list');
               if (!list || !list.parentNode || !wanted()) { if (have && !busy) have.remove(); return; }
-              if (have && have.previousElementSibling === list) return;
-              list.parentNode.insertBefore(have || build(), list.nextSibling);
+              // Last row of the item list, so it sits right under the items.
+              if (have && have.parentNode === list && !have.nextElementSibling) return;
+              list.appendChild(have || build());
             } catch (e) { /* never break the cart */ }
           }
           var queued = false;
